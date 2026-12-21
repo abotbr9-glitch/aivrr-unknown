@@ -1,0 +1,1 @@
+declare module 'expo-notifications' { export function getPermissionsAsync(): Promise<any>; export function requestPermissionsAsync(): Promise<any>; export function getExpoPushTokenAsync(o?: any): Promise<any>; export function scheduleNotificationAsync(c: any): Promise<string>; }

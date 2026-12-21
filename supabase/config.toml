@@ -1,0 +1,12 @@
+project_id = "aivrr-the-unknown"
+
+[auth]
+enable_signup = true
+minimum_password_length = 6
+
+[auth.external.apple]
+enabled = false # enable after Apple Services ID + key are created
+
+[storage.buckets.evidence]
+public = false
+file_size_limit = "50MiB"

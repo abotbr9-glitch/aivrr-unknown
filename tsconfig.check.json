@@ -1,0 +1,56 @@
+{
+ "compilerOptions": {
+  "allowImportingTsExtensions": true,
+  "esModuleInterop": true,
+  "forceConsistentCasingInFileNames": true,
+  "jsx": "react-jsx",
+  "module": "ESNext",
+  "moduleResolution": "bundler",
+  "noEmit": true,
+  "paths": {
+   "@react-native-async-storage/async-storage": [
+    "./src/types/stubs/async-storage.d.ts"
+   ],
+   "@supabase/supabase-js": [
+    "./src/types/stubs/supabase.d.ts"
+   ],
+   "expo-av": [
+    "./src/types/stubs/expo-av.d.ts"
+   ],
+   "expo-crypto": [
+    "./src/types/stubs/expo-crypto.d.ts"
+   ],
+   "expo-notifications": [
+    "./src/types/stubs/expo-notifications.d.ts"
+   ],
+   "expo-status-bar": [
+    "./src/types/stubs/expo-status-bar.d.ts"
+   ],
+   "react": [
+    "./src/types/stubs/react.d.ts"
+   ],
+   "react-native": [
+    "./src/types/stubs/react-native.d.ts"
+   ],
+   "react-native-iap": [
+    "./src/types/stubs/react-native-iap.d.ts"
+   ],
+   "react-native-url-polyfill/auto": [
+    "./src/types/stubs/empty.d.ts"
+   ],
+   "react/jsx-runtime": [
+    "./src/types/stubs/react.d.ts"
+   ]
+  },
+  "resolveJsonModule": true,
+  "skipLibCheck": true,
+  "strict": true,
+  "target": "ES2022",
+  "types": []
+ },
+ "include": [
+  "App.tsx",
+  "src/**/*.ts",
+  "src/**/*.tsx"
+ ]
+}

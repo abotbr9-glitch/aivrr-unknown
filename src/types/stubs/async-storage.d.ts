@@ -1,0 +1,1 @@
+declare module '@react-native-async-storage/async-storage' { const A: { getItem(k:string):Promise<string|null>; setItem(k:string,v:string):Promise<void>; removeItem(k:string):Promise<void> }; export default A; }

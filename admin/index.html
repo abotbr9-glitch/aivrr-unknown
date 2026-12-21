@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AIVRR — Admin</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+  <div class="logo">AIVRR</div>
+  <div class="muted">لوحة الإدارة — تحتاج حساب Supabase بصلاحية admin للتشغيل الفعلي</div>
+</header>
+<section id="connect" class="card">
+  <h2>الاتصال بـ Supabase</h2>
+  <label>Project URL <input id="url" placeholder="https://YOUR-PROJECT.supabase.co"></label>
+  <label>Anon key <input id="anon" placeholder="public anon key (never service role)"></label>
+  <label>بريد المدير <input id="email" type="email"></label>
+  <label>كلمة المرور <input id="password" type="password"></label>
+  <button id="login">تسجيل الدخول</button>
+  <p id="status" class="muted">غير متصل. بدون اتصال تعرض اللوحة هيكل الواجهات فقط ولا تحفظ شيئاً.</p>
+</section>
+<nav id="tabs">
+  <button data-tab="cases" class="active">القضايا</button>
+  <button data-tab="evidence">الأدلة</button>
+  <button data-tab="puzzles">الألغاز</button>
+  <button data-tab="reports">البلاغات</button>
+  <button data-tab="notifications">الإشعارات</button>
+  <button data-tab="stats">الإحصائيات</button>
+</nav>
+<main>
+  <section id="tab-cases" class="tab card">
+    <h2>القضايا</h2><button class="refresh" data-table="cases">تحديث</button>
+    <div class="table" id="rows-cases"></div>
+    <h3>إنشاء قضية</h3>
+    <form data-insert="cases">
+      <input name="slug" placeholder="slug" required>
+      <input name="title_en" placeholder="Title EN" required>
+      <input name="title_ar" placeholder="العنوان بالعربية" required>
+      <input name="starts_at" type="datetime-local" required>
+      <input name="ends_at" type="datetime-local" required>
+      <button>إنشاء (upcoming)</button>
+    </form>
+  </section>
+  <section id="tab-evidence" class="tab card hidden">
+    <h2>الأدلة وجدولة الفتح</h2><button class="refresh" data-table="evidence">تحديث</button>
+    <div class="table" id="rows-evidence"></div>
+    <h3>إضافة دليل</h3>
+    <form data-insert="evidence">
+      <input name="case_id" placeholder="case_id (uuid)" required>
+      <input name="day_number" type="number" placeholder="اليوم" required>
+      <input name="evidence_number" type="number" placeholder="رقم الدليل" required>
+      <select name="type"><option>document</option><option>photo</option><option>message</option><option>audio</option><option>video</option><option>map</option><option>code</option></select>
+      <input name="title_en" placeholder="Title EN" required>
+      <input name="title_ar" placeholder="العنوان" required>
+      <textarea name="body_en" placeholder="Body EN"></textarea>
+      <textarea name="body_ar" placeholder="النص بالعربية"></textarea>
+      <input name="unlock_at" type="datetime-local" required>
+      <button>حفظ الدليل</button>
+    </form>
+    <p class="muted">رفع ملفات الأدلة يكون إلى bucket خاص اسمه evidence؛ الروابط الموقعة تصدر بعد الفتح فقط.</p>
+  </section>
+  <section id="tab-puzzles" class="tab card hidden">
+    <h2>الألغاز</h2><button class="refresh" data-table="puzzles">تحديث</button>
+    <div class="table" id="rows-puzzles"></div>
+    <h3>إضافة لغز</h3>
+    <form data-insert="puzzles">
+      <input name="case_id" placeholder="case_id (uuid)" required>
+      <input name="day_number" type="number" placeholder="اليوم" required>
+      <input name="question_en" placeholder="Question EN" required>
+      <input name="question_ar" placeholder="السؤال" required>
+      <input name="unlock_at" type="datetime-local" required>
+      <button>حفظ اللغز</button>
+    </form>
+    <p class="muted">إجابة اللغز لا تُدخل هنا كنص؛ تُحسب تجزئتها وتُحفظ في puzzle_answers بصلاحية الخادم فقط.</p>
+  </section>
+  <section id="tab-reports" class="tab card hidden">
+    <h2>البلاغات</h2><button class="refresh" data-table="reports">تحديث</button>
+    <div class="table" id="rows-reports"></div>
+  </section>
+  <section id="tab-notifications" class="tab card hidden">
+    <h2>إرسال إشعار / إعلان</h2>
+    <form id="notify-form">
+      <input name="user_ids" placeholder="user ids مفصولة بفواصل" required>
+      <input name="title_en" placeholder="Title EN" required>
+      <input name="title_ar" placeholder="العنوان" required>
+      <textarea name="body_en" placeholder="Body EN"></textarea>
+      <textarea name="body_ar" placeholder="النص"></textarea>
+      <button>إرسال عبر send-notification</button>
+    </form>
+    <p id="notify-status" class="muted"></p>
+  </section>
+  <section id="tab-stats" class="tab card hidden">
+    <h2>الإحصائيات</h2>
+    <button id="load-stats">تحميل</button>
+    <div id="stats-out" class="table"></div>
+  </section>
+</main>
+<script src="admin.js"></script>
+</body>
+</html>

@@ -1,0 +1,1 @@
+declare module 'react-native-iap' { export function initConnection(): Promise<boolean>; export function getProducts(o:any):Promise<any[]>; export function requestPurchase(o:any):Promise<any>; export function getAvailablePurchases():Promise<any[]>; export function finishTransaction(o:any):Promise<void>; }

@@ -1,0 +1,2771 @@
+{
+ "id": "the-last-signal",
+ "title_en": "THE LAST SIGNAL",
+ "title_ar": "الإشارة الأخيرة",
+ "duration_days": 60,
+ "status": "content_complete_media_pending",
+ "written_days": 60,
+ "outline_days": 0,
+ "synopsis_en": "A recording from the fictional Nadir Relay station surfaces decades after it closed. Each day, one piece of evidence; each week, the story turns.",
+ "synopsis_ar": "تسجيل من محطة نادِر الخيالية يظهر بعد عقود من إغلاقها. كل يوم دليل، وكل أسبوع تنقلب القصة.",
+ "characters": [
+  {
+   "id": "lina",
+   "name_en": "Lina Haddad",
+   "name_ar": "لينا حداد",
+   "role_en": "Archive restorer who received the tape",
+   "role_ar": "مرممة أرشيف وصلها الشريط"
+  },
+  {
+   "id": "omar",
+   "name_en": "Omar Sayf",
+   "name_ar": "عمر سيف",
+   "role_en": "Broadcast engineer, missing since the station closed",
+   "role_ar": "مهندس بث، مفقود منذ إغلاق المحطة"
+  },
+  {
+   "id": "mara",
+   "name_en": "Dr. Mara Voss",
+   "name_ar": "د. مارا فوس",
+   "role_en": "Linguist who catalogued the station tapes",
+   "role_ar": "لغوية فهرست أشرطة المحطة"
+  },
+  {
+   "id": "yusuf",
+   "name_en": "Yusuf Karim",
+   "name_ar": "يوسف كريم",
+   "role_en": "Former night guard",
+   "role_ar": "حارس ليلي سابق"
+  },
+  {
+   "id": "rana",
+   "name_en": "Rana Sayf",
+   "name_ar": "رنا سيف",
+   "role_en": "Omar's sister",
+   "role_ar": "أخت عمر"
+  },
+  {
+   "id": "sami",
+   "name_en": "Sami Sayf",
+   "name_ar": "سامي سيف",
+   "role_en": "The youngest brother, who carried everything",
+   "role_ar": "الأخ الأصغر، الذي حمل كل شيء"
+  },
+  {
+   "id": "listener",
+   "name_en": "The Listener",
+   "name_ar": "المستمع",
+   "role_en": "Unknown correspondent",
+   "role_ar": "مراسل مجهول"
+  }
+ ],
+ "chapters": [
+  {
+   "id": 1,
+   "day_from": 1,
+   "day_to": 7,
+   "title_en": "The Signal",
+   "title_ar": "الإشارة",
+   "summary_en": "A tape that should not exist arrives at the archive.",
+   "summary_ar": "شريط ما كان يجب أن يوجد يصل إلى الأرشيف."
+  },
+  {
+   "id": 2,
+   "day_from": 8,
+   "day_to": 14,
+   "title_en": "The Archive",
+   "title_ar": "الأرشيف",
+   "summary_en": "Room 214 holds inventories that do not match.",
+   "summary_ar": "الغرفة 214 تحتفظ بجرد لا يتطابق."
+  },
+  {
+   "id": 3,
+   "day_from": 15,
+   "day_to": 22,
+   "title_en": "Voices",
+   "title_ar": "الأصوات",
+   "summary_en": "Every recording contains a second voice.",
+   "summary_ar": "كل تسجيل يحتوي صوتاً ثانياً."
+  },
+  {
+   "id": 4,
+   "day_from": 23,
+   "day_to": 30,
+   "title_en": "The Map",
+   "title_ar": "الخريطة",
+   "summary_en": "The station map hides a floor that was never built.",
+   "summary_ar": "خريطة المحطة تخفي طابقاً لم يُبنَ قط."
+  },
+  {
+   "id": 5,
+   "day_from": 31,
+   "day_to": 38,
+   "title_en": "The Listener",
+   "title_ar": "المستمع",
+   "summary_en": "Someone answered the broadcasts for thirty years.",
+   "summary_ar": "شخص ما كان يرد على البث منذ ثلاثين عاماً."
+  },
+  {
+   "id": 6,
+   "day_from": 39,
+   "day_to": 46,
+   "title_en": "The Fracture",
+   "title_ar": "الانكسار",
+   "summary_en": "The team's accounts of the last night diverge.",
+   "summary_ar": "روايات الفريق عن الليلة الأخيرة تتباعد."
+  },
+  {
+   "id": 7,
+   "day_from": 47,
+   "day_to": 54,
+   "title_en": "The Confession",
+   "title_ar": "الاعتراف",
+   "summary_en": "Mara's sealed statement is opened.",
+   "summary_ar": "يُفتح بيان مارا المختوم."
+  },
+  {
+   "id": 8,
+   "day_from": 55,
+   "day_to": 60,
+   "title_en": "The Last Signal",
+   "title_ar": "الإشارة الأخيرة",
+   "summary_en": "The final broadcast is scheduled. Everyone must decide what to send.",
+   "summary_ar": "البث الأخير مجدول. على الجميع أن يقرر ما سيُرسل."
+  }
+ ],
+ "days": [
+  {
+   "day": 1,
+   "chapter": 1,
+   "status": "written",
+   "title_en": "Day Zero Tape",
+   "title_ar": "شريط اليوم صفر",
+   "event_en": "Lina receives an unmarked tape. Its label is stamped three times in red ink.",
+   "event_ar": "تتلقى لينا شريطاً بلا علامة. خُتم ملصقه ثلاث مرات بحبر أحمر.",
+   "evidence": [
+    {
+     "id": "d1e1",
+     "type": "document",
+     "title_en": "Tape label",
+     "title_ar": "ملصق الشريط",
+     "body_en": "Label text: 'QRUWK DUFKLYH'. Below it, three red stamps, each reading: RECEIVED. A pencilled note: 'Every letter moved the same number of steps as the stamps. Move them back.'",
+     "body_ar": "نص الملصق: «QRUWK DUFKLYH». وتحته ثلاثة أختام حمراء كتب على كل منها: استُلم. وملاحظة بالقلم: «تحرك كل حرف بعدد خطوات الأختام. أعدها إلى الوراء.»"
+    },
+    {
+     "id": "d1e2",
+     "type": "message",
+     "title_en": "Lina's note",
+     "title_ar": "ملاحظة لينا",
+     "body_en": "The station closed in 1998. Nothing from Nadir Relay should still be arriving. Yet the courier log shows my name, written in Omar Sayf's hand.",
+     "body_ar": "أُغلقت المحطة عام 1998. لا شيء من محطة نادِر يجب أن يصل بعد. ومع ذلك يظهر اسمي في سجل الساعي بخط عمر سيف."
+    }
+   ],
+   "puzzle": {
+    "id": "d1p",
+    "question_en": "Decode the label. Where does the tape point?",
+    "question_ar": "فك شفرة الملصق. إلى أين يشير الشريط؟",
+    "hints_en": [
+     "Count the red stamps.",
+     "Each letter was shifted forward by that count.",
+     "Shift Q back by three."
+    ],
+    "hints_ar": [
+     "عدّ الأختام الحمراء.",
+     "أُزيح كل حرف إلى الأمام بهذا العدد.",
+     "أعد Q ثلاث خطوات إلى الوراء."
+    ],
+    "points": 100,
+    "answer_hash": "1906dcc33f8c1233b47777ca7d0f9f2dce58e2da7577749c212b98eee8e4f21d"
+   }
+  },
+  {
+   "day": 2,
+   "chapter": 1,
+   "status": "written",
+   "title_en": "The Frequency Log",
+   "title_ar": "سجل الترددات",
+   "event_en": "Inside the north archive box: a broadcast log with five entries and one room number hidden in the times.",
+   "event_ar": "داخل صندوق الأرشيف الشمالي: سجل بث بخمسة قيود ورقم غرفة مخفي في الأوقات.",
+   "evidence": [
+    {
+     "id": "d2e1",
+     "type": "document",
+     "title_en": "Broadcast log, last night",
+     "title_ar": "سجل البث، الليلة الأخيرة",
+     "body_en": "02:14 — carrier tone. 02:41 — Omar checks the mast. 02:14 — carrier tone repeats. 03:14 — silence. Note in margin: 'The room is the time that appears twice, without the colon.'",
+     "body_ar": "02:14 — نغمة حاملة. 02:41 — عمر يفحص الصاري. 02:14 — تتكرر النغمة. 03:14 — صمت. ملاحظة بالهامش: «الغرفة هي الوقت الذي يظهر مرتين، دون النقطتين.»"
+    },
+    {
+     "id": "d2e2",
+     "type": "photo",
+     "title_en": "Archive corridor",
+     "title_ar": "ممر الأرشيف",
+     "body_en": "A corridor of numbered doors. One door's paint is newer than the rest; its number plate has been removed, leaving three pale rectangles.",
+     "body_ar": "ممر أبواب مرقمة. طلاء باب واحد أحدث من البقية؛ أُزيلت لوحة رقمه تاركة ثلاثة مستطيلات باهتة."
+    }
+   ],
+   "puzzle": {
+    "id": "d2p",
+    "question_en": "Which room must Lina open? (digits only)",
+    "question_ar": "أي غرفة يجب أن تفتحها لينا؟ (أرقام فقط)",
+    "hints_en": [
+     "Look for a repeated time.",
+     "Remove the colon.",
+     "It is a three-digit room."
+    ],
+    "hints_ar": [
+     "ابحث عن وقت مكرر.",
+     "احذف النقطتين.",
+     "إنها غرفة من ثلاث خانات."
+    ],
+    "points": 100,
+    "answer_hash": "802b906a18591ead8a6dd809b262ace4c65c16e89764c40ae326cfcff811e10c"
+   }
+  },
+  {
+   "day": 3,
+   "chapter": 1,
+   "status": "written",
+   "title_en": "Mara's Memo",
+   "title_ar": "مذكرة مارا",
+   "event_en": "Room 214 contains Mara Voss's catalogue memo. Its lines are too carefully arranged.",
+   "event_ar": "تحتوي الغرفة 214 على مذكرة فهرسة مارا فوس. سطورها مرتبة بعناية مفرطة.",
+   "evidence": [
+    {
+     "id": "d3e1",
+     "type": "document",
+     "title_en": "Catalogue memo",
+     "title_ar": "مذكرة الفهرسة",
+     "body_en": "Many tapes were damaged by water.\nAll voices were logged by hand.\nRecords before 1990 are incomplete.\nAssume nothing here should be trusted at face value.\nListen to what the margins say.\nIndex cards were rewritten in 1998.\nEvery copy differs from its original.\nDoubt is the only honest catalogue.",
+     "body_ar": "Many tapes were damaged by water.\nAll voices were logged by hand.\nRecords before 1990 are incomplete.\nAssume nothing here should be trusted at face value.\nListen to what the margins say.\nIndex cards were rewritten in 1998.\nEvery copy differs from its original.\nDoubt is the only honest catalogue.\n(النص الإنجليزي مقصود كما هو؛ الحروف الأولى من السطور تحمل الرسالة.)"
+    },
+    {
+     "id": "d3e2",
+     "type": "message",
+     "title_en": "Yusuf's statement",
+     "title_ar": "إفادة يوسف",
+     "body_en": "Dr. Voss stayed late every night that last week. She said she was protecting us from a mistake. She never said whose.",
+     "body_ar": "بقيت الدكتورة فوس متأخرة كل ليلة في ذلك الأسبوع الأخير. قالت إنها تحمينا من خطأ. لم تقل أبداً خطأ من."
+    }
+   ],
+   "puzzle": {
+    "id": "d3p",
+    "question_en": "Read the memo's hidden sentence. What does it accuse?",
+    "question_ar": "اقرأ جملة المذكرة المخفية. بماذا تتهم؟",
+    "hints_en": [
+     "Take the first letter of each line.",
+     "Eight lines, two words.",
+     "The first word is a name."
+    ],
+    "hints_ar": [
+     "خذ الحرف الأول من كل سطر.",
+     "ثمانية سطور، كلمتان.",
+     "الكلمة الأولى اسم."
+    ],
+    "points": 100,
+    "answer_hash": "9355676e76efc5f8aba5b179edbede911eb7a521d371ac0eeb392c42549af615"
+   }
+  },
+  {
+   "day": 4,
+   "chapter": 1,
+   "status": "written",
+   "title_en": "The Tone Between Voices",
+   "title_ar": "النغمة بين الأصوات",
+   "event_en": "The tape's audio carries Morse tones under Omar's voice. A transcript card is included.",
+   "event_ar": "يحمل صوت الشريط نغمات مورس تحت صوت عمر. وبطاقة تفريغ مرفقة.",
+   "evidence": [
+    {
+     "id": "d4e1",
+     "type": "audio",
+     "title_en": "Tape audio, segment 4",
+     "title_ar": "صوت الشريط، المقطع 4",
+     "body_en": "Morse tones under the voice: ... .. .-.. . -. -.-. .  (A playable tone recording is bundled with the app demo assets.)",
+     "body_ar": "نغمات مورس تحت الصوت: ... .. .-.. . -. -.-. . (تسجيل نغمات قابل للتشغيل مرفق مع أصول العرض المحلي.)",
+     "asset": "morse-day4.wav"
+    },
+    {
+     "id": "d4e2",
+     "type": "document",
+     "title_en": "Morse card",
+     "title_ar": "بطاقة مورس",
+     "body_en": "S = ...   I = ..   L = .-..   E = .   N = -.   C = -.-.",
+     "body_ar": "S = ...   I = ..   L = .-..   E = .   N = -.   C = -.-."
+    }
+   ],
+   "puzzle": {
+    "id": "d4p",
+    "question_en": "Decode the Morse word.",
+    "question_ar": "فك كلمة مورس.",
+    "hints_en": [
+     "Split the tones into letters.",
+     "Use the Morse card.",
+     "It is what the station fell into."
+    ],
+    "hints_ar": [
+     "قسّم النغمات إلى حروف.",
+     "استخدم بطاقة مورس.",
+     "إنه ما سقطت فيه المحطة."
+    ],
+    "points": 100,
+    "answer_hash": "6a9e32e9be79bb5de28f9da2f0c65586b30a1fe2f445e3e2379e0f8b727f5704"
+   }
+  },
+  {
+   "day": 5,
+   "chapter": 1,
+   "status": "written",
+   "title_en": "Five Fragments",
+   "title_ar": "خمس شذرات",
+   "event_en": "Five dated fragments describe the last night. Their true order spells the key.",
+   "event_ar": "خمس شذرات مؤرخة تصف الليلة الأخيرة. ترتيبها الصحيح يهجئ المفتاح.",
+   "evidence": [
+    {
+     "id": "d5e1",
+     "type": "document",
+     "title_en": "Fragments A–E",
+     "title_ar": "الشذرات A–E",
+     "body_en": "A: 23:40 — Omar locks the transmitter room.\nB: 23:55 — The carrier tone stops.\nC: 23:05 — Mara arrives with a sealed envelope.\nD: 00:10 — Yusuf finds the corridor empty.\nE: 23:47 — A voice answers on the dead frequency.\nInstruction: 'Order us by the clock. Read our letters.'",
+     "body_ar": "A: 23:40 — عمر يقفل غرفة الإرسال.\nB: 23:55 — تتوقف النغمة الحاملة.\nC: 23:05 — مارا تصل بمظروف مختوم.\nD: 00:10 — يوسف يجد الممر فارغاً.\nE: 23:47 — صوت يرد على التردد الميت.\nتعليمة: «رتبونا حسب الساعة. اقرأوا حروفنا.»"
+    }
+   ],
+   "puzzle": {
+    "id": "d5p",
+    "question_en": "Order the fragments by time and give the five letters.",
+    "question_ar": "رتب الشذرات حسب الوقت وأعط الحروف الخمسة.",
+    "hints_en": [
+     "Start with the earliest time.",
+     "23:05 comes first; 00:10 is after midnight.",
+     "C, then A, then E..."
+    ],
+    "hints_ar": [
+     "ابدأ بأبكر وقت.",
+     "23:05 أولاً؛ و00:10 بعد منتصف الليل.",
+     "C ثم A ثم E..."
+    ],
+    "points": 100,
+    "answer_hash": "aa3dc3216612cfa56b5049e74e18ea9c1af5f9fe5704a397c0191db6058cd2d1"
+   }
+  },
+  {
+   "day": 6,
+   "chapter": 1,
+   "status": "written",
+   "title_en": "Two Inventories",
+   "title_ar": "جردان",
+   "event_en": "Two inventories of Room 214, one week apart. Something was removed and never logged.",
+   "event_ar": "جردان للغرفة 214 يفصل بينهما أسبوع. شيء أُزيل ولم يُسجل أبداً.",
+   "evidence": [
+    {
+     "id": "d6e1",
+     "type": "document",
+     "title_en": "Inventory, 3 March",
+     "title_ar": "الجرد، 3 مارس",
+     "body_en": "Items: tape reels (41), headphones (2), logbook, brass key, sealed envelope, wall clock.",
+     "body_ar": "الأصناف: بكرات شريط (41)، سماعات (2)، سجل، مفتاح نحاسي، مظروف مختوم، ساعة حائط."
+    },
+    {
+     "id": "d6e2",
+     "type": "document",
+     "title_en": "Inventory, 10 March",
+     "title_ar": "الجرد، 10 مارس",
+     "body_en": "Items: tape reels (41), headphones (2), logbook, sealed envelope, wall clock. Signed: M. Voss.",
+     "body_ar": "الأصناف: بكرات شريط (41)، سماعات (2)، سجل، مظروف مختوم، ساعة حائط. التوقيع: م. فوس."
+    }
+   ],
+   "puzzle": {
+    "id": "d6p",
+    "question_en": "What was removed between the two inventories?",
+    "question_ar": "ما الذي أُزيل بين الجردين؟",
+    "hints_en": [
+     "Compare item by item.",
+     "One item vanished.",
+     "It opens something."
+    ],
+    "hints_ar": [
+     "قارن صنفاً بصنف.",
+     "اختفى صنف واحد.",
+     "إنه يفتح شيئاً."
+    ],
+    "points": 100,
+    "answer_hash": "87844212e58786bb8a9cb67a7a03e6538dfa18c07f99b145cddac054e19c6247"
+   }
+  },
+  {
+   "day": 7,
+   "chapter": 1,
+   "status": "written",
+   "title_en": "The Unsent Tape",
+   "title_ar": "الشريط غير المرسل",
+   "event_en": "A letter from Omar, never posted, with four words cut out. The word bank is on the envelope.",
+   "event_ar": "رسالة من عمر لم تُرسل أبداً، قُصت منها أربع كلمات. بنك الكلمات على المظروف.",
+   "evidence": [
+    {
+     "id": "d7e1",
+     "type": "document",
+     "title_en": "Omar's letter",
+     "title_ar": "رسالة عمر",
+     "body_en": "'If you are reading this, the ___ was ___ ___. I recorded over my own voice so no one could use it. Forgive the ___ I chose.' Word bank on envelope: TAPE / NEVER / SENT / SILENCE.",
+     "body_ar": "«إذا كنت تقرأ هذا، فإن ___ لم يُ___ أبداً. سجلت فوق صوتي حتى لا يستخدمه أحد. سامح ___ الذي اخترته.» بنك الكلمات على المظروف: TAPE / NEVER / SENT / SILENCE. (الإجابة بالإنجليزية كما في الرسالة.)"
+    },
+    {
+     "id": "d7e2",
+     "type": "message",
+     "title_en": "Lina's closing note, week one",
+     "title_ar": "ملاحظة لينا الختامية، الأسبوع الأول",
+     "body_en": "Omar did not vanish during a broadcast. He staged a silence — and someone has been answering it ever since.",
+     "body_ar": "لم يختفِ عمر أثناء بث. لقد افتعل صمتاً — وشخص ما يرد عليه منذ ذلك الحين."
+    }
+   ],
+   "puzzle": {
+    "id": "d7p",
+    "question_en": "Complete Omar's sentence: THE ___ WAS ___ ___.",
+    "question_ar": "أكمل جملة عمر: THE ___ WAS ___ ___.",
+    "hints_en": [
+     "Use the word bank.",
+     "The first blank is the object Lina received.",
+     "It was never..."
+    ],
+    "hints_ar": [
+     "استخدم بنك الكلمات.",
+     "الفراغ الأول هو ما تلقته لينا.",
+     "لم يُرسل أبداً..."
+    ],
+    "points": 100,
+    "answer_hash": "19e162a53120684d09e450821bbcc956a568393cab9976df9120116602bf1e93"
+   }
+  },
+  {
+   "day": 8,
+   "chapter": 2,
+   "status": "written",
+   "title_en": "A second tape arrives addressed to Yusuf",
+   "title_ar": "شريط ثانٍ يصل موجهاً إلى يوسف",
+   "event_en": "A second tape arrives, addressed not to Lina but to Yusuf Karim. The courier log is again in Omar's hand.",
+   "event_ar": "يصل شريط ثانٍ، موجه لا إلى لينا بل إلى يوسف كريم. وسجل الساعي مرة أخرى بخط عمر.",
+   "evidence": [
+    {
+     "id": "d8e1",
+     "type": "document",
+     "title_en": "Courier label, second tape",
+     "title_ar": "ملصق الساعي، الشريط الثاني",
+     "body_en": "Addressee: Y. Karim. Sender field: blank. Track list, in pencil: 1) Corridor — 0:31. 2) Rain on the mast — 0:27. 3) A door closes — 0:40. Underneath: 'Add us in seconds. We are the year it ended.'",
+     "body_ar": "المرسَل إليه: ي. كريم. خانة المرسِل: فارغة. قائمة المقاطع بالقلم: 1) الممر — 0:31. 2) مطر على الصاري — 0:27. 3) باب يُغلق — 0:40. وتحتها: «اجمعونا بالثواني. نحن عام النهاية.»"
+    },
+    {
+     "id": "d8e2",
+     "type": "message",
+     "title_en": "Yusuf, on receiving it",
+     "title_ar": "يوسف، عند استلامه",
+     "body_en": "I never gave anyone this address. Omar knew it. So did Dr. Voss. One of them is still posting tapes — and I would like to know which.",
+     "body_ar": "لم أعطِ هذا العنوان لأحد. عمر كان يعرفه. والدكتورة فوس أيضاً. أحدهما ما زال يرسل الأشرطة — وأريد أن أعرف أيهما."
+    }
+   ],
+   "puzzle": {
+    "id": "d8p",
+    "question_en": "Add the three track lengths in seconds. What two-digit number do they make?",
+    "question_ar": "اجمع أطوال المقاطع الثلاثة بالثواني. ما الرقم المكوّن من خانتين؟",
+    "hints_en": [
+     "Convert each length to seconds first.",
+     "The total is under two minutes.",
+     "It matches the last two digits of the year the station closed."
+    ],
+    "hints_ar": [
+     "حوّل كل طول إلى ثوانٍ أولاً.",
+     "المجموع أقل من دقيقتين.",
+     "يطابق آخر رقمين من عام إغلاق المحطة."
+    ],
+    "points": 100,
+    "answer_hash": "29db0c6782dbd5000559ef4d9e953e300e2b479eed26d887ef3f92b921c06a67"
+   }
+  },
+  {
+   "day": 9,
+   "chapter": 2,
+   "status": "written",
+   "title_en": "The sealed envelope is weighed, not opened",
+   "title_ar": "يُوزن المظروف المختوم ولا يُفتح",
+   "event_en": "Lina refuses to break Mara's seal. Instead, the envelope from Room 214 is weighed against the inventory.",
+   "event_ar": "ترفض لينا كسر ختم مارا. بدلاً من ذلك يُوزن مظروف الغرفة 214 مقابل الجرد.",
+   "evidence": [
+    {
+     "id": "d9e1",
+     "type": "document",
+     "title_en": "Conservation weighing note",
+     "title_ar": "ملاحظة وزن الحفظ",
+     "body_en": "Sealed envelope, total: 412 g. Known parts: envelope paper 18 g, wax seal 6 g, inner sleeve 24 g. Reference weights from the Room 214 inventory: brass key 84 g, logbook 364 g, headphones 210 g, tape reel 180 g.",
+     "body_ar": "المظروف المختوم، المجموع: 412 غراماً. الأجزاء المعروفة: ورق المظروف 18 غراماً، الختم الشمعي 6 غرامات، الغلاف الداخلي 24 غراماً. أوزان مرجعية من جرد الغرفة 214: المفتاح النحاسي 84 غراماً، السجل 364 غراماً، السماعات 210 غرامات، بكرة الشريط 180 غراماً."
+    },
+    {
+     "id": "d9e2",
+     "type": "message",
+     "title_en": "Mara's instruction, on the envelope",
+     "title_ar": "تعليمة مارا، على المظروف",
+     "body_en": "In Mara's hand, under the seal: 'Do not open until the archive is wet.' Lina has read it eleven times. The archive is dry.",
+     "body_ar": "بخط مارا، تحت الختم: «لا يُفتح حتى يبتل الأرشيف.» قرأتها لينا إحدى عشرة مرة. الأرشيف جاف."
+    }
+   ],
+   "puzzle": {
+    "id": "d9p",
+    "question_en": "Subtract the known parts from the total. Which inventoried item weighs exactly what is inside?",
+    "question_ar": "اطرح الأجزاء المعروفة من المجموع. أي صنف من الجرد يزن تماماً ما في الداخل؟",
+    "hints_en": [
+     "412 minus paper, wax and sleeve.",
+     "The contents weigh over 300 grams.",
+     "Compare with the reference weights, item by item."
+    ],
+    "hints_ar": [
+     "412 ناقص الورق والشمع والغلاف.",
+     "المحتوى يزن أكثر من 300 غرام.",
+     "قارن بالأوزان المرجعية، صنفاً بصنف."
+    ],
+    "points": 100,
+    "answer_hash": "0beb7f13b677f73dd06358ae5afbd6673d26b8ece3e326d6258b4706932bdada"
+   }
+  },
+  {
+   "day": 10,
+   "chapter": 2,
+   "status": "written",
+   "title_en": "Handwriting analysis: two Omars",
+   "title_ar": "تحليل الخط: عمران",
+   "event_en": "An analyst compares the courier log with Omar's unsent letter. Only one of them is Omar's hand.",
+   "event_ar": "يقارن محلل سجل الساعي برسالة عمر غير المرسلة. واحد منهما فقط بخط عمر.",
+   "evidence": [
+    {
+     "id": "d10e1",
+     "type": "document",
+     "title_en": "Handwriting report",
+     "title_ar": "تقرير تحليل الخط",
+     "body_en": "First sample (courier log): looped g, crossed 7, dotted i. Second sample (the unsent letter): open g, plain 7, dotted i. Both samples were written slowly, by someone careful.",
+     "body_ar": "العينة الأولى (سجل الساعي): حرف g بحلقة، و7 مشطوبة، وi منقوطة. العينة الثانية (الرسالة غير المرسلة): حرف g مفتوح، و7 عادية، وi منقوطة. كُتبت العينتان ببطء، بيد حذرة."
+    },
+    {
+     "id": "d10e2",
+     "type": "document",
+     "title_en": "Omar's signed duty roster, 1997",
+     "title_ar": "جدول مناوبة عمر الموقّع، 1997",
+     "body_en": "Reference signature and entries, verified as Omar Sayf's: looped g, crossed 7, dotted i. The analyst adds: 'Whoever wrote the other sample had studied his hand — but not his habits.'",
+     "body_ar": "توقيع وقيود مرجعية موثقة بأنها لعمر سيف: حرف g بحلقة، و7 مشطوبة، وi منقوطة. ويضيف المحلل: «من كتب العينة الأخرى درس خطه — لا عاداته.»"
+    }
+   ],
+   "puzzle": {
+    "id": "d10p",
+    "question_en": "Which sample matches Omar's verified roster? Answer SAMPLE plus its letter.",
+    "question_ar": "أي عينة تطابق جدول عمر الموثق؟ أجب SAMPLE ثم حرفها.",
+    "hints_en": [
+     "Compare the three habits, not the shapes.",
+     "Two habits differ between the samples.",
+     "The roster shares its habits with the courier log."
+    ],
+    "hints_ar": [
+     "قارن العادات الثلاث، لا الأشكال.",
+     "عادتان تختلفان بين العينتين.",
+     "الجدول يشارك عاداته مع سجل الساعي."
+    ],
+    "points": 100,
+    "answer_hash": "4c87d628ba9eb7ab2318c6b026671ad9634f6de8e9de258eaa43bf8b8ebcb3a9"
+   }
+  },
+  {
+   "day": 11,
+   "chapter": 2,
+   "status": "written",
+   "title_en": "The wall clock runs backwards",
+   "title_ar": "ساعة الحائط تسير إلى الوراء",
+   "event_en": "The wall clock from the Room 214 inventory still runs — backwards, at a steady rate.",
+   "event_ar": "ساعة الحائط من جرد الغرفة 214 ما زالت تعمل — إلى الوراء، بمعدل ثابت.",
+   "evidence": [
+    {
+     "id": "d11e1",
+     "type": "photo",
+     "title_en": "Three photographs of the clock",
+     "title_ar": "ثلاث صور للساعة",
+     "body_en": "Photo timestamps and the clock face in each: taken 09:00, clock shows 11:58. Taken 10:00, clock shows 11:56. Taken 11:00, clock shows 11:54.",
+     "body_ar": "أوقات الصور ووجه الساعة في كل منها: التُقطت 09:00، الساعة تشير 11:58. التُقطت 10:00، الساعة تشير 11:56. التُقطت 11:00، الساعة تشير 11:54."
+    },
+    {
+     "id": "d11e2",
+     "type": "message",
+     "title_en": "Yusuf, about the clock",
+     "title_ar": "يوسف، عن الساعة",
+     "body_en": "Dr. Voss wound it every night that last week. She said: 'When its hands meet, open nothing.' I thought she was joking. She was not a woman who joked.",
+     "body_ar": "كانت الدكتورة فوس تملؤها كل ليلة في ذلك الأسبوع الأخير. قالت: «حين يلتقي عقرباها، لا تفتح شيئاً.» ظننتها تمزح. لم تكن امرأة تمزح."
+    }
+   ],
+   "puzzle": {
+    "id": "d11p",
+    "question_en": "The clock loses the same minutes every real hour. What will it show at real noon? (HH:MM)",
+    "question_ar": "تخسر الساعة الدقائق نفسها كل ساعة حقيقية. ماذا ستشير عند الظهر الحقيقي؟ (HH:MM)",
+    "hints_en": [
+     "Compare the three photographs.",
+     "It moves backwards two minutes per hour.",
+     "One more hour after the last photograph."
+    ],
+    "hints_ar": [
+     "قارن الصور الثلاث.",
+     "تتحرك إلى الوراء دقيقتين كل ساعة.",
+     "ساعة إضافية بعد الصورة الأخيرة."
+    ],
+    "points": 100,
+    "answer_hash": "ed1b39c81528078e745eb14e4bdfcb5f226b506699988cc7c63cb265e08d5c76"
+   }
+  },
+  {
+   "day": 12,
+   "chapter": 2,
+   "status": "written",
+   "title_en": "A listener writes back",
+   "title_ar": "المستمع يكتب رداً",
+   "event_en": "A letter arrives inside a returned archive book. Three words are underlined, in a hand nobody recognises.",
+   "event_ar": "تصل رسالة داخل كتاب أرشيف مُعاد. ثلاث كلمات تحتها خط، بخط لا يعرفه أحد.",
+   "evidence": [
+    {
+     "id": "d12e1",
+     "type": "message",
+     "title_en": "The listener's letter",
+     "title_ar": "رسالة المستمع",
+     "body_en": "Dear keeper, the *north* door was never locked. We left the *shelf* empty on purpose. Count *seven* stamps if you doubt us. You are not the first to listen, only the first to answer.",
+     "body_ar": "عزيزتي الحارسة، باب *north* لم يُقفل قط. تركنا *shelf* فارغاً عن قصد. عدّي *seven* أختام إن شككتِ بنا. لستِ أول من يستمع، فقط أول من يرد. (الكلمات بين النجوم هي المؤكدة في الأصل.)"
+    },
+    {
+     "id": "d12e2",
+     "type": "message",
+     "title_en": "Lina's note",
+     "title_ar": "ملاحظة لينا",
+     "body_en": "No stamp, no postmark. Whoever wrote this was inside the building — or inside the story we have been telling ourselves about it.",
+     "body_ar": "لا طابع ولا ختم بريد. من كتب هذا كان داخل المبنى — أو داخل القصة التي كنا نرويها لأنفسنا عنه."
+    }
+   ],
+   "puzzle": {
+    "id": "d12p",
+    "question_en": "Read only the underlined words, in order. Where do they send Lina?",
+    "question_ar": "اقرأ الكلمات المؤكدة فقط، بالترتيب. إلى أين ترسل لينا؟",
+    "hints_en": [
+     "Three words are marked in the letter.",
+     "Read them in the order they appear.",
+     "It is a place inside the archive."
+    ],
+    "hints_ar": [
+     "ثلاث كلمات مؤكدة في الرسالة.",
+     "اقرأها بترتيب ظهورها.",
+     "إنه مكان داخل الأرشيف."
+    ],
+    "points": 100,
+    "answer_hash": "ffceff17fd6acd1b231edd02f0051a2a0f2b965bd38390fe4366cbe17222aed1"
+   }
+  },
+  {
+   "day": 13,
+   "chapter": 2,
+   "status": "written",
+   "title_en": "Mara's index cards, originals found",
+   "title_ar": "بطاقات مارا الأصلية تُوجد",
+   "event_en": "Behind the place the letter named: Mara's original index cards, hidden before she rewrote the catalogue in 1998.",
+   "event_ar": "خلف المكان الذي سمّته الرسالة: بطاقات مارا الأصلية، أُخفيت قبل أن تعيد كتابة الفهرس عام 1998.",
+   "evidence": [
+    {
+     "id": "d13e1",
+     "type": "photo",
+     "title_en": "The original index cards",
+     "title_ar": "بطاقات الفهرسة الأصلية",
+     "body_en": "Cards photographed in order: 101, 103, 107, 109, 111. The numbering steps by two, and the dust outline shows one card was taken from the middle of the run.",
+     "body_ar": "البطاقات مصورة بالترتيب: 101، 103، 107، 109، 111. الترقيم يقفز بمقدار اثنين، ومحيط الغبار يظهر أن بطاقة أُخذت من وسط التسلسل."
+    },
+    {
+     "id": "d13e2",
+     "type": "document",
+     "title_en": "Mara's card, in her own hand",
+     "title_ar": "بطاقة مارا، بخط يدها",
+     "body_en": "'I rewrote the catalogue to move one tape out of reach. Forgive the lie; it was load-bearing. If you found these, the water is coming. — M.V.'",
+     "body_ar": "«أعدت كتابة الفهرس لأبعد شريطاً واحداً عن المتناول. سامحوا الكذبة؛ كانت تحمل البناء. إن وجدتم هذه، فالماء قادم. — م.ف.»"
+    }
+   ],
+   "puzzle": {
+    "id": "d13p",
+    "question_en": "Which card number is missing from the run? (digits only)",
+    "question_ar": "ما رقم البطاقة المفقودة من التسلسل؟ (أرقام فقط)",
+    "hints_en": [
+     "The numbers step by two.",
+     "Look between 103 and 107.",
+     "It is an odd number."
+    ],
+    "hints_ar": [
+     "الأرقام تقفز بمقدار اثنين.",
+     "انظر بين 103 و107.",
+     "إنه رقم فردي."
+    ],
+    "points": 100,
+    "answer_hash": "1253e9373e781b7500266caa55150e08e210bc8cd8cc70d89985e3600155e860"
+   }
+  },
+  {
+   "day": 14,
+   "chapter": 2,
+   "status": "written",
+   "title_en": "Chapter close: the north archive floods",
+   "title_ar": "ختام الفصل: الأرشيف الشمالي يغرق",
+   "event_en": "A pipe bursts above the north archive. Mara's condition is met: the archive is wet.",
+   "event_ar": "ينفجر أنبوب فوق الأرشيف الشمالي. يتحقق شرط مارا: الأرشيف ابتل.",
+   "evidence": [
+    {
+     "id": "d14e1",
+     "type": "document",
+     "title_en": "Maintenance report, flood night",
+     "title_ar": "تقرير الصيانة، ليلة الفيضان",
+     "body_en": "Water marks on the north archive wall: at midnight 110 cm, at 03:00 already 155 cm, rising steadily. Shelf heights: shelf 7 at 135 cm, shelf 8 at 155 cm, shelf 9 at 175 cm, shelf 10 at 195 cm.",
+     "body_ar": "علامات الماء على جدار الأرشيف الشمالي: عند منتصف الليل 110 سم، وعند 03:00 بلغ 155 سم، ويرتفع بثبات. ارتفاعات الرفوف: الرف 7 عند 135 سم، الرف 8 عند 155 سم، الرف 9 عند 175 سم، الرف 10 عند 195 سم."
+    },
+    {
+     "id": "d14e2",
+     "type": "message",
+     "title_en": "Lina, that night",
+     "title_ar": "لينا، تلك الليلة",
+     "body_en": "I carried the envelope out above my head. The wax had softened. Inside, something heavy shifted — like a book sliding in a box. Whatever Mara sealed, it survived the water she predicted.",
+     "body_ar": "حملت المظروف فوق رأسي إلى الخارج. كان الشمع قد لان. وفي الداخل انزلق شيء ثقيل — ككتاب ينزلق في صندوق. مهما ختمت مارا، فقد نجا من الماء الذي تنبأت به."
+    }
+   ],
+   "puzzle": {
+    "id": "d14p",
+    "question_en": "At this steady rate, how high will the water be at 06:00? (centimetres, digits only)",
+    "question_ar": "بهذا المعدل الثابت، كم سيبلغ ارتفاع الماء عند 06:00؟ (بالسنتيمتر، أرقام فقط)",
+    "hints_en": [
+     "Find the rise between midnight and 03:00.",
+     "Divide by three hours, then add three more hours.",
+     "It passes even the highest shelf listed."
+    ],
+    "hints_ar": [
+     "احسب الارتفاع بين منتصف الليل و03:00.",
+     "اقسم على ثلاث ساعات، ثم أضف ثلاث ساعات أخرى.",
+     "يتجاوز حتى أعلى رف مذكور."
+    ],
+    "points": 100,
+    "answer_hash": "27badc983df1780b60c2b3fa9d3a19a00e46aac798451f0febdca52920faaddf"
+   }
+  },
+  {
+   "day": 15,
+   "chapter": 3,
+   "status": "written",
+   "title_en": "Voiceprints: the answering voice is young",
+   "title_ar": "بصمات الصوت: الصوت المجيب شاب",
+   "event_en": "An analyst measures every voice on the tapes. The voice that answers Omar does not belong to an adult.",
+   "event_ar": "يقيس محلل كل صوت على الأشرطة. الصوت الذي يرد على عمر لا يخص بالغاً.",
+   "evidence": [
+    {
+     "id": "d15e1",
+     "type": "document",
+     "title_en": "Voiceprint report",
+     "title_ar": "تقرير بصمات الصوت",
+     "body_en": "Fundamental pitch, measured: Omar Sayf 110 Hz. Yusuf Karim 125 Hz. Dr. Mara Voss 185 Hz. The answering voice 265 Hz. Reference ranges: adult man 100–130 Hz, adult woman 165–255 Hz, child 250–400 Hz.",
+     "body_ar": "النغمة الأساسية، مقاسة: عمر سيف 110 هرتز. يوسف كريم 125 هرتز. الدكتورة مارا فوس 185 هرتز. الصوت المجيب 265 هرتز. نطاقات مرجعية: رجل بالغ 100–130 هرتز، امرأة بالغة 165–255 هرتز، طفل 250–400 هرتز."
+    },
+    {
+     "id": "d15e2",
+     "type": "message",
+     "title_en": "Lina, listening again",
+     "title_ar": "لينا، تستمع مجدداً",
+     "body_en": "It has Omar's cadence — his pauses, his way of ending a sentence downward. But it is young. As if someone recorded him before the station, before all of this.",
+     "body_ar": "فيه إيقاع عمر — وقفاته، وطريقته في إنهاء الجملة نزولاً. لكنه شاب. كأن شخصاً سجّله قبل المحطة، قبل كل هذا."
+    }
+   ],
+   "puzzle": {
+    "id": "d15p",
+    "question_en": "Whose reference range contains the answering voice's pitch? Answer with one word.",
+    "question_ar": "نطاق من المرجعي يحتوي نغمة الصوت المجيب؟ أجب بكلمة واحدة بالإنجليزية.",
+    "hints_en": [
+     "Find 265 Hz in the reference ranges.",
+     "It is above every adult range listed.",
+     "The youngest range on the report."
+    ],
+    "hints_ar": [
+     "ابحث عن 265 هرتز في النطاقات المرجعية.",
+     "إنه فوق كل نطاق بالغين مذكور.",
+     "أصغر نطاق في التقرير."
+    ],
+    "points": 100,
+    "answer_hash": "31ae76fa77700a5de7d8461ff6d50e694b5ec6e060c49587f2009e73665b961c"
+   }
+  },
+  {
+   "day": 16,
+   "chapter": 3,
+   "status": "written",
+   "title_en": "A recording from before the station existed",
+   "title_ar": "تسجيل من قبل وجود المحطة",
+   "event_en": "A tape box surfaces with a date from before Nadir Relay was built — and Omar's name already on it.",
+   "event_ar": "يظهر صندوق شريط بتاريخ قبل بناء محطة نادِر — واسم عمر عليه أصلاً.",
+   "evidence": [
+    {
+     "id": "d16e1",
+     "type": "document",
+     "title_en": "Station plaque and tape box",
+     "title_ar": "لوحة المحطة وصندوق الشريط",
+     "body_en": "Brass plaque, transcribed: 'Nadir Relay. Built 1974. First broadcast 3 March 1975.' Tape box, in faded ink: 'O. Sayf — test. 3 March 1965.' The frequency written under it is the dead frequency.",
+     "body_ar": "لوحة نحاسية، منقولة: «محطة نادِر. بُنيت 1974. أول بث 3 مارس 1975.» صندوق الشريط، بحبر باهت: «ع. سيف — اختبار. 3 مارس 1965.» والتردد المكتوب تحته هو التردد الميت."
+    },
+    {
+     "id": "d16e2",
+     "type": "document",
+     "title_en": "Archivist's note on the tape stock",
+     "title_ar": "ملاحظة الأرشيفي عن خام الشريط",
+     "body_en": "Edge code dates the tape stock itself to 1964. The box could be a later lie. The tape cannot: whatever is recorded on it was recorded on stock older than the station.",
+     "body_ar": "رمز الحافة يؤرخ خام الشريط نفسه إلى 1964. قد يكون الصندوق كذبة لاحقة. الشريط لا يمكن: مهما سُجل عليه فقد سُجل على خام أقدم من المحطة."
+    }
+   ],
+   "puzzle": {
+    "id": "d16p",
+    "question_en": "How many years before the first broadcast is the tape box dated? (digits only)",
+    "question_ar": "كم عاماً قبل أول بث يؤرَّخ صندوق الشريط؟ (أرقام فقط)",
+    "hints_en": [
+     "Compare the two March dates.",
+     "Same day, same month.",
+     "Subtract the earlier year from the later."
+    ],
+    "hints_ar": [
+     "قارن تاريخي مارس.",
+     "اليوم نفسه والشهر نفسه.",
+     "اطرح العام الأبكر من الأحدث."
+    ],
+    "points": 100,
+    "answer_hash": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5"
+   }
+  },
+  {
+   "day": 17,
+   "chapter": 3,
+   "status": "written",
+   "title_en": "The dead frequency answers at noon",
+   "title_ar": "التردد الميت يرد ظهراً",
+   "event_en": "For four days the dead frequency has answered at noon — each day a little higher than the last.",
+   "event_ar": "لأربعة أيام يرد التردد الميت ظهراً — كل يوم أعلى قليلاً من سابقه.",
+   "evidence": [
+    {
+     "id": "d17e1",
+     "type": "document",
+     "title_en": "Noon listening log",
+     "title_ar": "سجل استماع الظهر",
+     "body_en": "Day one, noon: carrier at 87.5 MHz, one word, unintelligible. Day two: 87.9 MHz. Day three: 88.3 MHz. Day four: 88.7 MHz. The word is clearer each day.",
+     "body_ar": "اليوم الأول، الظهر: نغمة حاملة عند 87.5 ميغاهرتز، كلمة واحدة غير مفهومة. اليوم الثاني: 87.9 ميغاهرتز. اليوم الثالث: 88.3 ميغاهرتز. اليوم الرابع: 88.7 ميغاهرتز. الكلمة أوضح كل يوم."
+    },
+    {
+     "id": "d17e2",
+     "type": "message",
+     "title_en": "Lina's note",
+     "title_ar": "ملاحظة لينا",
+     "body_en": "It is climbing toward us, or we are climbing toward it. Tomorrow at noon I will be waiting on the right frequency — if I can predict it.",
+     "body_ar": "إنه يصعد نحونا، أو نحن نصعد نحوه. غداً ظهراً سأنتظر على التردد الصحيح — إن استطعت التنبؤ به."
+    }
+   ],
+   "puzzle": {
+    "id": "d17p",
+    "question_en": "Predict tomorrow's noon frequency in MHz. (digits and decimal point only)",
+    "question_ar": "تنبأ بتردد ظهر الغد بالميغاهرتز. (أرقام ونقطة عشرية فقط)",
+    "hints_en": [
+     "Find the step between consecutive days.",
+     "The step never changes.",
+     "Add it once more to the last value."
+    ],
+    "hints_ar": [
+     "احسب الخطوة بين الأيام المتتالية.",
+     "الخطوة لا تتغير أبداً.",
+     "أضفها مرة أخرى إلى القيمة الأخيرة."
+    ],
+    "points": 100,
+    "answer_hash": "09fc45830f429d81892f6ec50d523835a29978b4da0f11f0e1fea24fd1820cc8"
+   }
+  },
+  {
+   "day": 18,
+   "chapter": 3,
+   "status": "written",
+   "title_en": "Yusuf confesses the corridor was not empty",
+   "title_ar": "يوسف يعترف أن الممر لم يكن فارغاً",
+   "event_en": "Yusuf revises his statement from the last night. The corridor held a fourth person.",
+   "event_ar": "يعدّل يوسف إفادته عن الليلة الأخيرة. الممر كان فيه شخص رابع.",
+   "evidence": [
+    {
+     "id": "d18e1",
+     "type": "message",
+     "title_en": "Yusuf's revised statement",
+     "title_ar": "إفادة يوسف المعدّلة",
+     "body_en": "I told you the corridor was empty at 00:10. It was not. A figure stood there in a guard's coat — my coat, left on its hook. I was at the gate. I have been ashamed of that coat for thirty years.",
+     "body_ar": "قلت لكم إن الممر كان فارغاً عند 00:10. لم يكن. وقف فيه شخص بمعطف حارس — معطفي، المتروك على خطافه. كنت عند البوابة. أخجل من ذلك المعطف منذ ثلاثين عاماً."
+    },
+    {
+     "id": "d18e2",
+     "type": "document",
+     "title_en": "Gate and door logs, last night",
+     "title_ar": "سجلا البوابة والأبواب، الليلة الأخيرة",
+     "body_en": "Gate log: Yusuf Karim signed at the gate 00:05–00:20. Room 214 door log: Mara Voss inside until 00:15. Transmitter room: locked from inside by Omar Sayf at 23:40, opened by force the next morning. No fourth name appears in any log.",
+     "body_ar": "سجل البوابة: يوسف كريم موقّع عند البوابة 00:05–00:20. سجل باب الغرفة 214: مارا فوس بالداخل حتى 00:15. غرفة الإرسال: أُقفلت من الداخل بيد عمر سيف عند 23:40، وفُتحت بالقوة صباح اليوم التالي. لا اسم رابع في أي سجل."
+    }
+   ],
+   "puzzle": {
+    "id": "d18p",
+    "question_en": "Everyone named was somewhere else at 00:10. Who was in the corridor?",
+    "question_ar": "كل من ذُكر كان في مكان آخر عند 00:10. من كان في الممر؟ أجب بالإنجليزية.",
+    "hints_en": [
+     "Place Yusuf, Mara and Omar at 00:10.",
+     "None of the three can be the figure.",
+     "It is the one who has been answering ever since."
+    ],
+    "hints_ar": [
+     "حدد أماكن يوسف ومارا وعمر عند 00:10.",
+     "لا أحد من الثلاثة يمكن أن يكون الشخص.",
+     "إنه من يرد منذ ذلك الحين."
+    ],
+    "points": 100,
+    "answer_hash": "0d9325311fd8a034322345d2eb3568711306827ae759efef5984836fd1578deb"
+   }
+  },
+  {
+   "day": 19,
+   "chapter": 3,
+   "status": "written",
+   "title_en": "A child's voice counts backwards",
+   "title_ar": "صوت طفل يعد تنازلياً",
+   "event_en": "On the predicted frequency, the young voice counts — backwards, in steps, and stops at static.",
+   "event_ar": "على التردد المتوقع، الصوت الشاب يعد — تنازلياً، بخطوات، ويتوقف عند التشويش.",
+   "evidence": [
+    {
+     "id": "d19e1",
+     "type": "audio",
+     "title_en": "Noon recording, transcript",
+     "title_ar": "تسجيل الظهر، التفريغ",
+     "body_en": "A child's voice, calm: 'forty-two… thirty-nine… thirty-six…' then static swallows one number, then: '…thirty… twenty-seven…' and the carrier ends.",
+     "body_ar": "صوت طفل، هادئ: «forty-two… thirty-nine… thirty-six…» ثم يبتلع التشويش رقماً واحداً، ثم: «…thirty… twenty-seven…» وتنتهي النغمة الحاملة."
+    },
+    {
+     "id": "d19e2",
+     "type": "message",
+     "title_en": "Lina's note",
+     "title_ar": "ملاحظة لينا",
+     "body_en": "Thirty-three was Omar's locker number. I checked the roster twice. A countdown, a locker, or an address — the voice does not waste numbers.",
+     "body_ar": "ثلاثة وثلاثون كان رقم خزانة عمر. تحققت من الجدول مرتين. عد تنازلي أو خزانة أو عنوان — الصوت لا يهدر الأرقام."
+    }
+   ],
+   "puzzle": {
+    "id": "d19p",
+    "question_en": "Which number did the static swallow? (digits only)",
+    "question_ar": "ما الرقم الذي ابتلعه التشويش؟ (أرقام فقط)",
+    "hints_en": [
+     "The voice counts down in equal steps.",
+     "Each step is three.",
+     "It falls between thirty-six and thirty."
+    ],
+    "hints_ar": [
+     "الصوت يعد تنازلياً بخطوات متساوية.",
+     "كل خطوة ثلاث.",
+     "يقع بين ستة وثلاثين وثلاثين."
+    ],
+    "points": 100,
+    "answer_hash": "c6f3ac57944a531490cd39902d0f777715fd005efac9a30622d5f5205e7f6894"
+   }
+  },
+  {
+   "day": 20,
+   "chapter": 3,
+   "status": "written",
+   "title_en": "Static shaped like breathing",
+   "title_ar": "تشويش على هيئة تنفس",
+   "event_en": "Under the static, an analyst finds a rhythm: breathing, slowing down, in a room that matches Room 214.",
+   "event_ar": "تحت التشويش يجد محلل إيقاعاً: تنفس يتباطأ، في غرفة تطابق الغرفة 214.",
+   "evidence": [
+    {
+     "id": "d20e1",
+     "type": "document",
+     "title_en": "Waveform analysis",
+     "title_ar": "تحليل الموجة",
+     "body_en": "Breath peaks in the static, in seconds from the start: 0, 4, 9, 15, 22. Each gap is one second longer than the one before. Room tone under the breathing matches Room 214's dimensions.",
+     "body_ar": "قمم التنفس في التشويش، بالثواني من البداية: 0، 4، 9، 15، 22. كل فجوة أطول بثانية من سابقتها. ونغمة الغرفة تحت التنفس تطابق أبعاد الغرفة 214."
+    },
+    {
+     "id": "d20e2",
+     "type": "message",
+     "title_en": "Analyst's covering note",
+     "title_ar": "ملاحظة المحلل المرافقة",
+     "body_en": "Whoever is breathing is falling asleep — or being slowed down. I have analysed tape for twenty years. I do not like this one.",
+     "body_ar": "من يتنفس يغفو — أو يُبطَّأ. حللت أشرطة لعشرين عاماً. لا يعجبني هذا."
+    }
+   ],
+   "puzzle": {
+    "id": "d20p",
+    "question_en": "At what second will the next breath peak fall? (digits only)",
+    "question_ar": "عند أي ثانية ستقع قمة التنفس التالية؟ (أرقام فقط)",
+    "hints_en": [
+     "List the gaps between peaks.",
+     "The gaps grow by one each time.",
+     "Add the next gap to the last peak."
+    ],
+    "hints_ar": [
+     "سرد الفجوات بين القمم.",
+     "الفجوات تكبر بواحد كل مرة.",
+     "أضف الفجوة التالية إلى القمة الأخيرة."
+    ],
+    "points": 100,
+    "answer_hash": "624b60c58c9d8bfb6ff1886c2fd605d2adeb6ea4da576068201b6c6958ce93f4"
+   }
+  },
+  {
+   "day": 21,
+   "chapter": 3,
+   "status": "written",
+   "title_en": "The mast light blinks in Morse",
+   "title_ar": "ضوء الصاري يومض بمورس",
+   "event_en": "The station has been closed for decades, but its mast light still blinks — at 02:14, in Morse.",
+   "event_ar": "المحطة مغلقة منذ عقود، لكن ضوء صاريها ما زال يومض — عند 02:14، بمورس.",
+   "evidence": [
+    {
+     "id": "d21e1",
+     "type": "photo",
+     "title_en": "Mast light, long exposure",
+     "title_ar": "ضوء الصاري، تعريض طويل",
+     "body_en": "Flash pattern photographed at 02:14: short-long-long, then long-short, then short-short, then long. A Morse card is taped inside the archive door: W = .--   A = .-   I = ..   T = -",
+     "body_ar": "نمط الومضات مصوراً عند 02:14: قصيرة-طويلة-طويلة، ثم طويلة-قصيرة، ثم قصيرتان، ثم طويلة. وبطاقة مورس ملصقة داخل باب الأرشيف: W = .--   A = .-   I = ..   T = -"
+    },
+    {
+     "id": "d21e2",
+     "type": "message",
+     "title_en": "Yusuf, from the road",
+     "title_ar": "يوسف، من الطريق",
+     "body_en": "I drove past at night. The light was on. Someone maintains it, Lina — someone who knows we are listening now, and is telling us what to do.",
+     "body_ar": "مررت ليلاً بالسيارة. كان الضوء يعمل. شخص ما يصونه يا لينا — شخص يعرف أننا نستمع الآن، ويخبرنا بما نفعل."
+    }
+   ],
+   "puzzle": {
+    "id": "d21p",
+    "question_en": "Decode the mast light's Morse word.",
+    "question_ar": "فك كلمة مورس من ضوء الصاري.",
+    "hints_en": [
+     "Four groups of flashes, four letters.",
+     "Use the Morse card on the archive door.",
+     "It is an instruction, not a name."
+    ],
+    "hints_ar": [
+     "أربع مجموعات ومضات، أربعة حروف.",
+     "استخدم بطاقة مورس على باب الأرشيف.",
+     "إنها تعليمة، لا اسم."
+    ],
+    "points": 100,
+    "answer_hash": "4f618185f2ea5253635939166e5196b74642977aa2b03835f8b87277a8130f33"
+   }
+  },
+  {
+   "day": 22,
+   "chapter": 3,
+   "status": "written",
+   "title_en": "Chapter close: Lina broadcasts a question",
+   "title_ar": "ختام الفصل: لينا تبث سؤالاً",
+   "event_en": "Lina stops only listening. At 02:14 she broadcasts one question on the dead frequency — and something answers in bursts of static.",
+   "event_ar": "تتوقف لينا عن الاكتفاء بالاستماع. عند 02:14 تبث سؤالاً واحداً على التردد الميت — وشيء ما يرد بدفعات من التشويش.",
+   "evidence": [
+    {
+     "id": "d22e1",
+     "type": "audio",
+     "title_en": "The reply, burst counts",
+     "title_ar": "الرد، أعداد الدفعات",
+     "body_en": "Lina's question, recorded: 'Who maintains the mast light?' The reply is four groups of static bursts, counted carefully: 8 bursts, then 5, then 12, then 16. A note in the margin: 'A is one. Z is twenty-six.'",
+     "body_ar": "سؤال لينا، مسجلاً: «من يصون ضوء الصاري؟» الرد أربع مجموعات من دفعات التشويش، معدودة بعناية: 8 دفعات، ثم 5، ثم 12، ثم 16. ملاحظة بالهامش: «A تساوي واحداً. Z تساوي ستة وعشرين.»"
+    },
+    {
+     "id": "d22e2",
+     "type": "message",
+     "title_en": "Yusuf, after the broadcast",
+     "title_ar": "يوسف، بعد البث",
+     "body_en": "You asked who. It did not answer who. Whatever is on that frequency, it is not boasting. It sounded — I will say it plainly — like someone trapped.",
+     "body_ar": "سألتِ من. لم يرد بمن. مهما كان على ذلك التردد، فهو لا يتباهى. بدا — وسأقولها صراحة — كشخص محاصَر."
+    }
+   ],
+   "puzzle": {
+    "id": "d22p",
+    "question_en": "Convert each burst count to a letter (A=1). What word did the frequency send?",
+    "question_ar": "حوّل كل عدد دفعات إلى حرف (A=1). ما الكلمة التي أرسلها التردد؟ أجب بالإنجليزية.",
+    "hints_en": [
+     "Four counts, four letters.",
+     "8 is the eighth letter of the alphabet.",
+     "It is a plea, not a name."
+    ],
+    "hints_ar": [
+     "أربعة أعداد، أربعة حروف.",
+     "8 هو الحرف الثامن في الأبجدية الإنجليزية.",
+     "إنه نداء، لا اسم."
+    ],
+    "points": 100,
+    "answer_hash": "37a6760fa43caf5b1ea02f22251b1456c39e060a4918ba3e963dbde336f16148"
+   }
+  },
+  {
+   "day": 23,
+   "chapter": 4,
+   "status": "written",
+   "title_en": "A floor plan with a ninth room",
+   "title_ar": "مخطط طابق بغرفة تاسعة",
+   "event_en": "Behind the archive door, a floor plan of the station. Eight rooms are drawn around a blank the plan refuses to label.",
+   "event_ar": "خلف باب الأرشيف، مخطط طابق للمحطة. ثماني غرف مرسومة حول فراغ يرفض المخطط تسميته.",
+   "evidence": [
+    {
+     "id": "d23e1",
+     "type": "photo",
+     "title_en": "Station floor plan",
+     "title_ar": "مخطط طابق المحطة",
+     "body_en": "The plan is a three-by-three grid. Top row, left to right: NW, N, NE. Middle row: W, ?, E. Bottom row: SW, S, SE. Eight rooms are named by their compass positions. The ninth space is blank, with no door drawn on any side.",
+     "body_ar": "المخطط شبكة ثلاثة في ثلاثة. الصف العلوي، من اليسار: NW ثم N ثم NE. الصف الأوسط: W ثم ؟ ثم E. الصف السفلي: SW ثم S ثم SE. ثماني غرف مسماة بمواضعها البوصلة. والمساحة التاسعة فارغة، بلا باب مرسوم على أي جانب."
+    },
+    {
+     "id": "d23e2",
+     "type": "document",
+     "title_en": "Surveyor's note, 1974",
+     "title_ar": "ملاحظة المسّاح، 1974",
+     "body_en": "'Building measures nine bays by nine. Eight fitted out as rooms. The remaining bay was sealed during construction at the client's request. No access. Do not core-drill.'",
+     "body_ar": "«المبنى تسع فتحات في تسع. ثمانٍ جُهزت غرفاً. والفتحة الباقية خُتمت أثناء البناء بطلب العميل. لا منفذ. لا تحفروا.»"
+    }
+   ],
+   "puzzle": {
+    "id": "d23p",
+    "question_en": "Where is the sealed ninth space? Answer with its position, then ROOM.",
+    "question_ar": "أين تقع المساحة التاسعة المختومة؟ أجب بموضعها بالإنجليزية ثم كلمة ROOM.",
+    "hints_en": [
+     "Read the grid row by row.",
+     "Every compass position is taken except one.",
+     "It touches all eight rooms."
+    ],
+    "hints_ar": [
+     "اقرأ الشبكة صفاً صفاً.",
+     "كل موضع بوصلة مشغول إلا واحداً.",
+     "إنه يلامس الغرف الثماني كلها."
+    ],
+    "points": 100,
+    "answer_hash": "6f0762f2d54cbe588463b5080d4e15dee91599822dc1850d6335ec730f2218df"
+   }
+  },
+  {
+   "day": 24,
+   "chapter": 4,
+   "status": "written",
+   "title_en": "Stairs that end at a wall",
+   "title_ar": "سلالم تنتهي بجدار",
+   "event_en": "A service stair behind the transmitter room climbs toward the sealed space — and ends at a blank wall. Something knocks from the other side.",
+   "event_ar": "سلم خدمة خلف غرفة الإرسال يصعد نحو المساحة المختومة — وينتهي بجدار أعمى. وشيء ما يطرق من الجانب الآخر.",
+   "evidence": [
+    {
+     "id": "d24e1",
+     "type": "audio",
+     "title_en": "Knocking behind the wall",
+     "title_ar": "طرق خلف الجدار",
+     "body_en": "Knock groups, recorded and counted: 3 knocks, pause, 1, pause, 4, pause, 1, pause, 5, pause — then silence, as if waiting for Lina to knock the next group herself.",
+     "body_ar": "مجموعات الطرق، مسجلة ومعدودة: 3 طرقات، وقفة، 1، وقفة، 4، وقفة، 1، وقفة، 5، وقفة — ثم صمت، كأنها تنتظر أن تطرق لينا المجموعة التالية بنفسها."
+    },
+    {
+     "id": "d24e2",
+     "type": "photo",
+     "title_en": "The station seal, carved on the wall",
+     "title_ar": "ختم المحطة، منحوتاً على الجدار",
+     "body_en": "A circle carved into the wall at the top of the stairs. Under it, a schoolbook line in Omar's hand: 'Circumference divided by diameter begins 3.1415 — it never ends, and neither do we.'",
+     "body_ar": "دائرة منحوتة في الجدار أعلى السلالم. وتحتها سطر مدرسي بخط عمر: «المحيط مقسوماً على القطر يبدأ 3.1415 — لا ينتهي أبداً، ولا نحن.»"
+    }
+   ],
+   "puzzle": {
+    "id": "d24p",
+    "question_en": "How many knocks must Lina answer with? (digits only)",
+    "question_ar": "بكم طرقة يجب أن ترد لينا؟ (أرقام فقط)",
+    "hints_en": [
+     "The knock groups spell a famous number.",
+     "Compare them with the line under the circle.",
+     "It is the next digit after the five."
+    ],
+    "hints_ar": [
+     "مجموعات الطرق تهجئ عدداً مشهوراً.",
+     "قارنها بالسطر تحت الدائرة.",
+     "إنه الرقم التالي بعد الخمسة."
+    ],
+    "points": 100,
+    "answer_hash": "19581e27de7ced00ff1ce50b2047e7a567c76b1cbaebabe5ef03f7c3017bb5b7"
+   }
+  },
+  {
+   "day": 25,
+   "chapter": 4,
+   "status": "written",
+   "title_en": "The map's compass points inland",
+   "title_ar": "بوصلة الخريطة تشير إلى الداخل",
+   "event_en": "The station map's compass rose is wrong on purpose: its needle has been re-inked, day by day, turning away from the sea.",
+   "event_ar": "وردة بوصلة خريطة المحطة خاطئة عمداً: أُعيد تحبير إبرتها، يوماً بعد يوم، مبتعدة عن البحر.",
+   "evidence": [
+    {
+     "id": "d25e1",
+     "type": "photo",
+     "title_en": "Compass rose, five inkings",
+     "title_ar": "وردة البوصلة، خمسة تحبيرات",
+     "body_en": "Five needle positions, inked in five shades from oldest to newest: N, then NE, then E, then SE. The fifth inking is only a scratch, unfinished. Each turn is exactly one compass point clockwise.",
+     "body_ar": "خمسة مواضع للإبرة، محبّرة بخمس درجات من الأقدم إلى الأحدث: N، ثم NE، ثم E، ثم SE. والتحبير الخامس مجرد خدش، غير مكتمل. كل انعطاف نقطة بوصلة واحدة بالضبط باتجاه عقارب الساعة."
+    },
+    {
+     "id": "d25e2",
+     "type": "message",
+     "title_en": "Yusuf, on the map",
+     "title_ar": "يوسف، عن الخريطة",
+     "body_en": "The sea is west of the station; every child here knows it. Whoever re-inked that compass was not lost. They were leaving directions — for someone coming after.",
+     "body_ar": "البحر غرب المحطة؛ كل طفل هنا يعرف ذلك. من أعاد تحبير تلك البوصلة لم يكن تائهاً. كان يترك اتجاهات — لمن يأتي بعده."
+    }
+   ],
+   "puzzle": {
+    "id": "d25p",
+    "question_en": "Which compass direction does the unfinished fifth inking point to? Answer in full.",
+    "question_ar": "إلى أي اتجاه بوصلة يشير التحبير الخامس غير المكتمل؟ أجب بالكامل بالإنجليزية.",
+    "hints_en": [
+     "List the directions in order.",
+     "Each step turns one point clockwise.",
+     "After SE comes the direction opposite N."
+    ],
+    "hints_ar": [
+     "سرد الاتجاهات بالترتيب.",
+     "كل خطوة تنعطف نقطة واحدة مع عقارب الساعة.",
+     "بعد SE يأتي الاتجاه المقابل لـ N."
+    ],
+    "points": 100,
+    "answer_hash": "881dac23c6a82829e90bca7dc670f92077d01aa407e9b89c057accebd5222810"
+   }
+  },
+  {
+   "day": 26,
+   "chapter": 4,
+   "status": "written",
+   "title_en": "Coordinates hidden in reel numbers",
+   "title_ar": "إحداثيات مخفية في أرقام البكرات",
+   "event_en": "Four tape reels were numbered unlike the rest. Their numbers are not numbers — they are map coordinates, and one reel is missing.",
+   "event_ar": "أربع بكرات شريط رُقمت بخلاف البقية. أرقامها ليست أرقاماً — إنها إحداثيات خريطة، وبكرة واحدة مفقودة.",
+   "evidence": [
+    {
+     "id": "d26e1",
+     "type": "document",
+     "title_en": "Reel numbers, shelf seven",
+     "title_ar": "أرقام البكرات، الرف السابع",
+     "body_en": "Three reels carry paired numbers instead of catalogue numbers: (2,3), (2,9) and (8,3). The shelf dust shows a fourth reel stood with them. Lina's note: 'On the station grid these are three corners of a rectangle. The fourth corner is the place.'",
+     "body_ar": "ثلاث بكرات تحمل أرقاماً مزدوجة بدل أرقام الفهرسة: (2,3) و(2,9) و(8,3). وغبار الرف يظهر أن بكرة رابعة وقفت معها. ملاحظة لينا: «على شبكة المحطة هذه ثلاث زوايا لمستطيل. والزاوية الرابعة هي المكان.»"
+    },
+    {
+     "id": "d26e2",
+     "type": "photo",
+     "title_en": "Station grid overlay",
+     "title_ar": "تراكب شبكة المحطة",
+     "body_en": "The grid's origin is the mast. Eastings run right, northings run up. The three known corners all fall on open ground — except the missing one, which falls inside the transmitter building's footprint.",
+     "body_ar": "أصل الشبكة هو الصاري. الإحداثيات الشرقية إلى اليمين، والشمالية إلى الأعلى. الزوايا الثلاث المعروفة تقع كلها على أرض مفتوحة — إلا المفقودة، فتقع داخل بصمة مبنى الإرسال."
+    }
+   ],
+   "puzzle": {
+    "id": "d26p",
+    "question_en": "Give the missing corner's coordinates as two numbers separated by a space.",
+    "question_ar": "أعط إحداثيات الزاوية المفقودة رقمين يفصل بينهما فراغ.",
+    "hints_en": [
+     "A rectangle's corners share their values in pairs.",
+     "One x-value and one y-value are each used only once.",
+     "Combine the two lonely values."
+    ],
+    "hints_ar": [
+     "زوايا المستطيل تتشارك قيمها أزواجاً.",
+     "قيمة سينية وقيمة صادية تُستعمل كل منهما مرة واحدة فقط.",
+     "اجمع القيمتين الوحيدتين."
+    ],
+    "points": 100,
+    "answer_hash": "4cb10054848796fb338a51fe45682f56485fea403d0832fc5c0b993f2234b90a"
+   }
+  },
+  {
+   "day": 27,
+   "chapter": 4,
+   "status": "written",
+   "title_en": "A well beneath the transmitter",
+   "title_ar": "بئر تحت جهاز الإرسال",
+   "event_en": "At the missing corner, under the transmitter floor: a capped shaft. Lina drops a stone and times the echo of the splash.",
+   "event_ar": "عند الزاوية المفقودة، تحت أرضية جهاز الإرسال: عمود مغطى. تُسقط لينا حجراً وتوقّت صدى الارتطام بالماء.",
+   "evidence": [
+    {
+     "id": "d27e1",
+     "type": "document",
+     "title_en": "Shaft measurement note",
+     "title_ar": "ملاحظة قياس العمود",
+     "body_en": "Stone dropped from the cap. Splash echo returns after 0.24 seconds. Lina's physics margin: 'Sound here travels about 300 metres per second. The echo makes the journey twice — down and back.'",
+     "body_ar": "حجر أُسقط من الغطاء. صدى الارتطام يعود بعد 0.24 ثانية. هامش لينا الفيزيائي: «الصوت هنا يسافر نحو 300 متر في الثانية. والصدى يقطع الرحلة مرتين — نزولاً وعودة.»"
+    },
+    {
+     "id": "d27e2",
+     "type": "message",
+     "title_en": "Yusuf, at the cap",
+     "title_ar": "يوسف، عند الغطاء",
+     "body_en": "That cap was poured before I was hired. Nobody ever told the guard there was a shaft under his feet. Omar knew. Omar always knew where the building was hollow.",
+     "body_ar": "صُبّ ذلك الغطاء قبل توظيفي. لم يخبر أحد الحارس قط أن تحت قدميه عموداً. عمر كان يعرف. عمر دائماً يعرف أين المبنى أجوف."
+    }
+   ],
+   "puzzle": {
+    "id": "d27p",
+    "question_en": "How deep is the water below the cap, in metres? (digits only)",
+    "question_ar": "كم عمق الماء تحت الغطاء، بالأمتار؟ (أرقام فقط)",
+    "hints_en": [
+     "Multiply speed by echo time for the round trip.",
+     "Then halve it: the echo travelled twice.",
+     "The shaft is deeper than the building is tall."
+    ],
+    "hints_ar": [
+     "اضرب السرعة في زمن الصدى لرحلة الذهاب والعودة.",
+     "ثم اقسم على اثنين: الصدى سافر مرتين.",
+     "العمود أعمق من ارتفاع المبنى."
+    ],
+    "points": 100,
+    "answer_hash": "76a50887d8f1c2e9301755428990ad81479ee21c25b43215cf524541e0503269"
+   }
+  },
+  {
+   "day": 28,
+   "chapter": 4,
+   "status": "written",
+   "title_en": "The listener knows Lina's name",
+   "title_ar": "المستمع يعرف اسم لينا",
+   "event_en": "A letter arrives addressed to Lina by a childhood nickname nobody at the archive has ever used. Someone handled that envelope who should not know it.",
+   "event_ar": "تصل رسالة موجهة إلى لينا بلقب طفولة لم يستخدمه أحد في الأرشيف قط. شخص ما مسك ذلك المظروف ولا يجب أن يعرفه.",
+   "evidence": [
+    {
+     "id": "d28e1",
+     "type": "document",
+     "title_en": "Delivery record, the letter",
+     "title_ar": "سجل تسليم الرسالة",
+     "body_en": "The address label was machine-printed at the depot with Lina's full name. The nickname was added afterwards, in pencil, by hand. Handlers, in order: the depot driver who collected it, Mara Voss who logged it at the archive desk, and Yusuf Karim who carried it upstairs.",
+     "body_ar": "ملصق العنوان طُبع آلياً في المستودع باسم لينا الكامل. واللقب أُضيف بعد ذلك، بالقلم، باليد. المتناولون، بالترتيب: سائق المستودع الذي جمعه، ومارا فوس التي سجلته عند مكتب الأرشيف، ويوسف كريم الذي حمله إلى الأعلى."
+    },
+    {
+     "id": "d28e2",
+     "type": "document",
+     "title_en": "Elimination notes",
+     "title_ar": "ملاحظات الاستبعاد",
+     "body_en": "Yusuf, sworn: 'I never knew any nickname; I carried a sealed envelope.' The pencilled letters show an open g and a plain 7 — not Mara's hand, which the roster samples prove looped and crossed. The depot's own log shows the envelope sat in the collection van overnight, before either of them touched it.",
+     "body_ar": "يوسف، مقسماً: «لم أعرف أي لقب قط؛ حملت مظروفاً مختوماً.» والحروف المكتوبة بالقلم تظهر g مفتوحة و7 عادية — ليست يد مارا، التي تثبت عينات الجدول أنها بحلقة ومشطوبة. وسجل المستودع نفسه يظهر أن المظروف بقي في سيارة الجمع طوال الليل، قبل أن يمسه أي منهما."
+    }
+   ],
+   "puzzle": {
+    "id": "d28p",
+    "question_en": "Two handlers are ruled out. Who added the nickname? Answer THE plus their job.",
+    "question_ar": "استُبعد متناولان. من أضاف اللقب؟ أجب THE ثم وظيفته بالإنجليزية.",
+    "hints_en": [
+     "The nickname was added by hand, after printing.",
+     "Yusuf never knew it; the hand is not Mara's.",
+     "One handler remains — the first one."
+    ],
+    "hints_ar": [
+     "اللقب أُضيف باليد، بعد الطباعة.",
+     "يوسف لم يعرفه قط؛ واليد ليست يد مارا.",
+     "يبقى متناول واحد — الأول."
+    ],
+    "points": 100,
+    "answer_hash": "c85c95a38fc86db11b80d279e64fc5f11ebde75830aa837223246553a492ee69"
+   }
+  },
+  {
+   "day": 29,
+   "chapter": 4,
+   "status": "written",
+   "title_en": "Chapter close: descent",
+   "title_ar": "ختام الفصل: النزول",
+   "event_en": "Lina descends the shaft on an iron ladder. Some rungs are painted gold, in a pattern too deliberate to be decoration.",
+   "event_ar": "تنزل لينا العمود على سلم حديدي. بعض الدرجات مطلية بالذهبي، بنمط متعمد أكثر من أن يكون زخرفة.",
+   "evidence": [
+    {
+     "id": "d29e1",
+     "type": "photo",
+     "title_en": "The ladder, gold rungs",
+     "title_ar": "السلم، الدرجات الذهبية",
+     "body_en": "Rungs are numbered from the cap. The gold-painted rungs Lina has passed: 2, 3, 5, 7, 11. Below her, the ladder continues into dark. Her note: 'Gold means safe. The pattern is the instruction.'",
+     "body_ar": "الدرجات مرقمة من الغطاء. الدرجات المطلية بالذهبي التي مرت بها لينا: 2، 3، 5، 7، 11. وتحتَها يستمر السلم في الظلام. ملاحظتها: «الذهبي يعني آمن. والنمط هو التعليمة.»"
+    },
+    {
+     "id": "d29e2",
+     "type": "message",
+     "title_en": "Lina, from the shaft",
+     "title_ar": "لينا، من العمود",
+     "body_en": "The water is below me and the wall beside me is not rock. It is brick, laid by hand, with a door outline in it. The ninth space has a basement. Or the basement has a ninth space.",
+     "body_ar": "الماء تحتي والجدار بجانبي ليس صخراً. إنه طوب، بُني باليد، وفيه محيط باب. للمساحة التاسعة قبو. أو للقبو مساحة تاسعة."
+    }
+   ],
+   "puzzle": {
+    "id": "d29p",
+    "question_en": "What is the number of the next gold rung below Lina? (digits only)",
+    "question_ar": "ما رقم الدرجة الذهبية التالية تحت لينا؟ (أرقام فقط)",
+    "hints_en": [
+     "The gold numbers share a mathematical property.",
+     "Each has exactly two divisors.",
+     "The next one is below eleven, not far."
+    ],
+    "hints_ar": [
+     "الأرقام الذهبية تتشارك خاصية رياضية.",
+     "لكل منها قاسمان بالضبط.",
+     "التالي تحت الأحد عشر، ليس بعيداً."
+    ],
+    "points": 100,
+    "answer_hash": "3fdba35f04dc8c462986c992bcf875546257113072a909c162f7e470e581e278"
+   }
+  },
+  {
+   "day": 30,
+   "chapter": 4,
+   "status": "written",
+   "title_en": "Thirty years of replies, catalogued",
+   "title_ar": "ثلاثون عاماً من الردود مفهرسة",
+   "event_en": "Below the shaft, a dry chamber: reply tapes catalogued by year, one for every year since the station closed. Almost every year.",
+   "event_ar": "تحت العمود، حجرة جافة: أشرطة ردود مفهرسة بالسنة، واحد لكل سنة منذ إغلاق المحطة. تقريباً كل سنة.",
+   "evidence": [
+    {
+     "id": "d30e1",
+     "type": "document",
+     "title_en": "Reply catalogue, chamber wall",
+     "title_ar": "فهرس الردود، جدار الحجرة",
+     "body_en": "Catalogued reply years, in order: 1999, 2000, 2001, 2002, 2003, 2004, 2005, 2007, 2008, 2009, 2010, 2011, 2012. The shelf space between two entries is exactly one tape wide, and empty.",
+     "body_ar": "سنوات الردود المفهرسة، بالترتيب: 1999، 2000، 2001، 2002، 2003، 2004، 2005، 2007، 2008، 2009، 2010، 2011، 2012. ومساحة الرف بين قيدين بعرض شريط واحد بالضبط، وفارغة."
+    },
+    {
+     "id": "d30e2",
+     "type": "message",
+     "title_en": "Lina, in the chamber",
+     "title_ar": "لينا، في الحجرة",
+     "body_en": "Someone answered Omar every year, and someone shelved the answers like a librarian. The empty slot is not damage. It is a year nobody answered — or a year somebody took.",
+     "body_ar": "شخص ما رد على عمر كل سنة، وشخص ما رتّب الردود كأمين مكتبة. الفراغ ليس تلفاً. إنه سنة لم يرد فيها أحد — أو سنة أخذها شخص ما."
+    }
+   ],
+   "puzzle": {
+    "id": "d30p",
+    "question_en": "Which year's reply is missing from the catalogue? (digits only)",
+    "question_ar": "رد أي سنة مفقود من الفهرس؟ (أرقام فقط)",
+    "hints_en": [
+     "The years run in order without gaps — almost.",
+     "Find where the sequence jumps by two.",
+     "The empty slot sits between its neighbours."
+    ],
+    "hints_ar": [
+     "السنوات تسير بالترتيب دون فجوات — تقريباً.",
+     "ابحث أين يقفز التسلسل بمقدار اثنين.",
+     "الفراغ يقع بين جارتيه."
+    ],
+    "points": 100,
+    "answer_hash": "6f6a4e56098cfd9af29e3ae549503b370211a4e94421457fe4cfd39a38a1fa08"
+   }
+  },
+  {
+   "day": 31,
+   "chapter": 5,
+   "status": "written",
+   "title_en": "The listener's first letter, 1999",
+   "title_ar": "رسالة المستمع الأولى، 1999",
+   "event_en": "The earliest reply in the chamber is a letter, not a tape. Its date is impossible — and that impossibility is the message.",
+   "event_ar": "أقدم رد في الحجرة رسالة، لا شريط. وتاريخها مستحيل — وتلك الاستحالة هي الرسالة.",
+   "evidence": [
+    {
+     "id": "d31e1",
+     "type": "document",
+     "title_en": "First reply letter",
+     "title_ar": "رسالة الرد الأولى",
+     "body_en": "Dated at the top, in a careful hand: 29 February 1999. Body: 'Omar, the frequency is warm. I will answer every year until you tell me to stop. Do not thank me. Counting is how I pray.'",
+     "body_ar": "مؤرخة في الأعلى، بخط حذر: 29 فبراير 1999. النص: «عمر، التردد دافئ. سأرد كل سنة حتى تقول لي توقف. لا تشكرني. العدّ هو صلاتي.»"
+    },
+    {
+     "id": "d31e2",
+     "type": "document",
+     "title_en": "Calendar reference card",
+     "title_ar": "بطاقة مرجع التقويم",
+     "body_en": "Archive calendar card: 'February has 29 days only in a leap year. A year is a leap year when it divides by 4, unless it divides by 100 without dividing by 400.'",
+     "body_ar": "بطاقة تقويم الأرشيف: «فبراير فيه 29 يوماً فقط في السنة الكبيسة. والسنة كبيسة حين تقبل القسمة على 4، ما لم تقبل القسمة على 100 دون 400.»"
+    }
+   ],
+   "puzzle": {
+    "id": "d31p",
+    "question_en": "What is wrong with the letter's date? Answer with the reason, four words.",
+    "question_ar": "ما الخطأ في تاريخ الرسالة؟ أجب بالسبب بالإنجليزية، أربع كلمات.",
+    "hints_en": [
+     "Check February's length that year.",
+     "Divide the year by four.",
+     "The date never existed."
+    ],
+    "hints_ar": [
+     "تحقق من طول فبراير في تلك السنة.",
+     "اقسم السنة على أربعة.",
+     "التاريخ لم يوجد قط."
+    ],
+    "points": 100,
+    "answer_hash": "1867e8d6f7858406935c30e00d29bbf61fcda7ae8f62778a914db8a687ac4ff2"
+   }
+  },
+  {
+   "day": 32,
+   "chapter": 5,
+   "status": "written",
+   "title_en": "A reply dated next week",
+   "title_ar": "رد مؤرخ بالأسبوع القادم",
+   "event_en": "A new reply reaches Lina dated ahead of itself — postmarked, impossibly, in the station's first week on air.",
+   "event_ar": "يصل لينا رد جديد مؤرخ قبل أوانه — مختوم بريدياً، باستحالة، في أسبوع المحطة الأول على الهواء.",
+   "evidence": [
+    {
+     "id": "d32e1",
+     "type": "document",
+     "title_en": "Postmark and station log",
+     "title_ar": "ختم البريد وسجل المحطة",
+     "body_en": "Station log, transcribed: 'First broadcast: Monday, 3 March 1975.' The reply envelope's postmark reads 13 March 1975 — ten days later, in the same month. Inside, one line: 'You are counting correctly. Keep going.'",
+     "body_ar": "سجل المحطة، منقولاً: «أول بث: الاثنين، 3 مارس 1975.» وختم بريد مظروف الرد يقرأ 13 مارس 1975 — بعد عشرة أيام، في الشهر نفسه. وبالداخل سطر واحد: «تعدّين بشكل صحيح. واصلي.»"
+    },
+    {
+     "id": "d32e2",
+     "type": "message",
+     "title_en": "Lina's note",
+     "title_ar": "ملاحظة لينا",
+     "body_en": "Either someone forged a fifty-year-old postmark to encourage me, or the replies were always written ahead of the questions. I do not know which frightens me more.",
+     "body_ar": "إما أن شخصاً زوّر ختم بريد عمره خمسون عاماً ليشجعني، أو أن الردود كانت دائماً تُكتب قبل الأسئلة. لا أعرف أيهما يخيفني أكثر."
+    }
+   ],
+   "puzzle": {
+    "id": "d32p",
+    "question_en": "On what weekday was the reply postmarked? Answer in full.",
+    "question_ar": "في أي يوم من الأسبوع خُتم الرد بريدياً؟ أجب بالكامل بالإنجليزية.",
+    "hints_en": [
+     "Count forward from the first broadcast.",
+     "Ten days is a week plus three.",
+     "Monday plus three days."
+    ],
+    "hints_ar": [
+     "عدّ إلى الأمام من أول بث.",
+     "عشرة أيام أسبوع وثلاثة.",
+     "الاثنين زائد ثلاثة أيام."
+    ],
+    "points": 100,
+    "answer_hash": "88854c40fd5fbe9721ad6f5dedce7960fa449e846806409e3d3932230794989c"
+   }
+  },
+  {
+   "day": 33,
+   "chapter": 5,
+   "status": "written",
+   "title_en": "Omar's handwriting, aged",
+   "title_ar": "خط عمر وقد شاخ",
+   "event_en": "Reply envelopes across the decades carry Omar's hand — ageing year by year. One sample does not belong to the sequence.",
+   "event_ar": "مظاريف الردود عبر العقود تحمل خط عمر — يشيخ سنة بعد سنة. وعينة واحدة لا تنتمي إلى التسلسل.",
+   "evidence": [
+    {
+     "id": "d33e1",
+     "type": "document",
+     "title_en": "Slant measurements, five samples",
+     "title_ar": "قياسات الميل، خمس عينات",
+     "body_en": "Analyst's table — sample, year, letter slant in degrees: A, 1998, 12 degrees. B, 2003, 10 degrees. C, 2008, 15 degrees. D, 2013, 6 degrees. E, 2018, 4 degrees. Note: 'A hand ageing naturally loses slant at a steady rate.'",
+     "body_ar": "جدول المحلل — العينة، السنة، ميل الحروف بالدرجات: A، 1998، 12 درجة. B، 2003، 10 درجات. C، 2008، 15 درجة. D، 2013، 6 درجات. E، 2018، 4 درجات. ملاحظة: «اليد التي تشيخ طبيعياً تفقد الميل بمعدل ثابت.»"
+    },
+    {
+     "id": "d33e2",
+     "type": "message",
+     "title_en": "Analyst's covering note",
+     "title_ar": "ملاحظة المحلل المرافقة",
+     "body_en": "Four of these hands are one hand growing old. The fifth is someone imitating a younger Omar than the year allows. Imitators always overdo the slant.",
+     "body_ar": "أربع من هذه الأيدي يد واحدة تشيخ. والخامسة شخص يقلد عمراً أصغر مما تسمح به السنة. المقلدون دائماً يبالغون في الميل."
+    }
+   ],
+   "puzzle": {
+    "id": "d33p",
+    "question_en": "Which sample breaks the steady ageing pattern? Answer SAMPLE plus its letter.",
+    "question_ar": "أي عينة تكسر نمط الشيخوخة الثابت؟ أجب SAMPLE ثم حرفها.",
+    "hints_en": [
+     "The slant should fall by the same amount each step.",
+     "Work out what each year should show.",
+     "One sample leans the wrong way entirely."
+    ],
+    "hints_ar": [
+     "الميل يجب أن ينقص بالمقدار نفسه كل خطوة.",
+     "احسب ما يجب أن تظهره كل سنة.",
+     "عينة واحدة تميل بالاتجاه الخاطئ تماماً."
+    ],
+    "points": 100,
+    "answer_hash": "97c7e4727a0123fd3a5015a6a23062f6611c8b643e2175e9b181c63579f04cf1"
+   }
+  },
+  {
+   "day": 34,
+   "chapter": 5,
+   "status": "written",
+   "title_en": "The replies stop for exactly one year",
+   "title_ar": "تتوقف الردود عاماً كاملاً بالضبط",
+   "event_en": "Between two reply tapes, the catalogue shows a silence of exactly one year. Lina measures it to the day.",
+   "event_ar": "بين شريطي رد، يظهر الفهرس صمتاً لعام كامل بالضبط. تقيسه لينا باليوم.",
+   "evidence": [
+    {
+     "id": "d34e1",
+     "type": "document",
+     "title_en": "Reply dates, the silent year",
+     "title_ar": "تواريخ الردود، سنة الصمت",
+     "body_en": "Last reply before the silence: 14 June 2011. First reply after it: 14 June 2012. Between them, nothing — no tape, no letter, no burst of static. The chamber shelf for that span is labelled only: 'held'.",
+     "body_ar": "آخر رد قبل الصمت: 14 يونيو 2011. وأول رد بعده: 14 يونيو 2012. وبينهما لا شيء — لا شريط ولا رسالة ولا دفعة تشويش. ورف الحجرة لتلك الفترة موسوم فقط: «محتجَز»."
+    },
+    {
+     "id": "d34e2",
+     "type": "document",
+     "title_en": "Calendar reference card",
+     "title_ar": "بطاقة مرجع التقويم",
+     "body_en": "Archive calendar card: 'A common year has 365 days. A leap year has one more. February gains its extra day in years divisible by 4.'",
+     "body_ar": "بطاقة تقويم الأرشيف: «السنة العادية فيها 365 يوماً. والكبيسة فيها يوم إضافي. وفبراير يكسب يومه الإضافي في السنوات القابلة للقسمة على 4.»"
+    }
+   ],
+   "puzzle": {
+    "id": "d34p",
+    "question_en": "How many days long was the silence, exactly? (digits only)",
+    "question_ar": "كم يوماً طال الصمت، بالضبط؟ (أرقام فقط)",
+    "hints_en": [
+     "Same date, one year apart.",
+     "Check whether the span contains a leap February.",
+     "It is one more than a common year."
+    ],
+    "hints_ar": [
+     "التاريخ نفسه، بفارق سنة.",
+     "تحقق هل تحتوي الفترة فبراير كبيساً.",
+     "إنه أكثر بيوم من السنة العادية."
+    ],
+    "points": 100,
+    "answer_hash": "600b4cdf20cc06a7b5a5cca5f7464296861815519af6d8a14604201b13965ab8"
+   }
+  },
+  {
+   "day": 35,
+   "chapter": 5,
+   "status": "written",
+   "title_en": "A voice ages across the tapes",
+   "title_ar": "صوت يشيخ عبر الأشرطة",
+   "event_en": "The answering voice has been measured for decades. It is ageing toward a pitch Lina already knows.",
+   "event_ar": "الصوت المجيب يُقاس منذ عقود. إنه يشيخ نحو نغمة تعرفها لينا أصلاً.",
+   "evidence": [
+    {
+     "id": "d35e1",
+     "type": "document",
+     "title_en": "Voiceprint measurements, by year",
+     "title_ar": "قياسات بصمة الصوت، بالسنة",
+     "body_en": "Fundamental pitch of the answering voice: 1998, 265 Hz. 2008, 215 Hz. 2018, 165 Hz. Reference, from the station roster: Omar Sayf, adult, 110 Hz. The analyst notes the fall is perfectly steady.",
+     "body_ar": "النغمة الأساسية للصوت المجيب: 1998، 265 هرتز. 2008، 215 هرتز. 2018، 165 هرتز. ومرجع، من جدول المحطة: عمر سيف، بالغاً، 110 هرتز. ويلاحظ المحلل أن الانخفاض ثابت تماماً."
+    },
+    {
+     "id": "d35e2",
+     "type": "message",
+     "title_en": "Lina, listening to the decades",
+     "title_ar": "لينا، تستمع إلى العقود",
+     "body_en": "A child in the first reply. A young man in the later ones. If the fall continues, one year the voice on the frequency will be indistinguishable from Omar's own. I need to know which year — before it arrives.",
+     "body_ar": "طفل في الرد الأول. وشاب في الردود اللاحقة. إن استمر الانخفاض، ففي سنة ما سيصبح الصوت على التردد لا يُميَّز عن صوت عمر نفسه. أحتاج أن أعرف أي سنة — قبل أن تصل."
+    }
+   ],
+   "puzzle": {
+    "id": "d35p",
+    "question_en": "In what year will the voice reach Omar's adult pitch at this steady rate? (digits only)",
+    "question_ar": "في أي سنة سيصل الصوت إلى نغمة عمر البالغة بهذا المعدل الثابت؟ (أرقام فقط)",
+    "hints_en": [
+     "Find the fall per decade, then per year.",
+     "How many hertz remain after the last measurement?",
+     "Divide the remainder by the yearly fall."
+    ],
+    "hints_ar": [
+     "احسب الانخفاض كل عقد، ثم كل سنة.",
+     "كم هرتز تبقى بعد آخر قياس؟",
+     "اقسم الباقي على الانخفاض السنوي."
+    ],
+    "points": 100,
+    "answer_hash": "8f0f97e140e126a4404a09eb1e14a53b7c742701c4290a5d1702d14daec22ee8"
+   }
+  },
+  {
+   "day": 36,
+   "chapter": 5,
+   "status": "written",
+   "title_en": "Chapter close: the listener, plural",
+   "title_ar": "ختام الفصل: المستمع بصيغة الجمع",
+   "event_en": "Lina lays every reply envelope side by side. The hands do not age as one hand should — they alternate.",
+   "event_ar": "تضع لينا كل مظاريف الردود جنباً إلى جنب. الأيدي لا تشيخ كما يجب ليد واحدة — إنها تتناوب.",
+   "evidence": [
+    {
+     "id": "d36e1",
+     "type": "document",
+     "title_en": "Envelope hands, measured",
+     "title_ar": "أيدي المظاريف، مقيسة",
+     "body_en": "Analyst's table — year, slant, letter g: 1999, 12 degrees, looped g. 2004, 4 degrees, plain g. 2009, 10 degrees, looped g. 2014, 4 degrees, plain g. 2019, 8 degrees, looped g. 2024, 4 degrees, plain g. Note: 'One pattern ages. The other never changes at all.'",
+     "body_ar": "جدول المحلل — السنة، الميل، حرف g: 1999، 12 درجة، g بحلقة. 2004، 4 درجات، g عادية. 2009، 10 درجات، g بحلقة. 2014، 4 درجات، g عادية. 2019، 8 درجات، g بحلقة. 2024، 4 درجات، g عادية. ملاحظة: «نمط واحد يشيخ. والآخر لا يتغير أبداً.»"
+    },
+    {
+     "id": "d36e2",
+     "type": "message",
+     "title_en": "Lina's chapter note",
+     "title_ar": "ملاحظة لينا الختامية للفصل",
+     "body_en": "The voice on the tapes ages. The hand that carries the envelopes does not. I have been hunting a person. I should have been hunting a relay.",
+     "body_ar": "الصوت على الأشرطة يشيخ. واليد التي تحمل المظاريف لا تشيخ. كنت أطارد شخصاً. وكان يجب أن أطارد تتابعاً."
+    }
+   ],
+   "puzzle": {
+    "id": "d36p",
+    "question_en": "How many writers produced the reply envelopes? Answer with a number word, then PEOPLE.",
+    "question_ar": "كم كاتباً أنتج مظاريف الردود؟ أجب بكلمة عدد بالإنجليزية ثم كلمة PEOPLE.",
+    "hints_en": [
+     "Group the envelopes by their letter g.",
+     "One group ages; the other is frozen.",
+     "Count the distinct hands."
+    ],
+    "hints_ar": [
+     "جمّع المظاريف حسب حرف g فيها.",
+     "مجموعة تشيخ؛ والأخرى مجمدة.",
+     "عدّ الأيدي المتميزة."
+    ],
+    "points": 100,
+    "answer_hash": "555f6f83c288bbc77e89aea5f90fde46b098d3217a4420cdfe37b3957cbe5899"
+   }
+  },
+  {
+   "day": 37,
+   "chapter": 5,
+   "status": "written",
+   "title_en": "Mara's statement is located",
+   "title_ar": "يُحدد موقع بيان مارا",
+   "event_en": "Mara's sealed statement was never in Room 214. Her own index card says where she filed it — in arithmetic.",
+   "event_ar": "بيان مارا المختوم لم يكن قط في الغرفة 214. وبطاقة فهرسها نفسها تقول أين حفظته — بالحساب.",
+   "evidence": [
+    {
+     "id": "d37e1",
+     "type": "document",
+     "title_en": "Index card, Mara's hand",
+     "title_ar": "بطاقة فهرس، بخط مارا",
+     "body_en": "Card text: 'My statement rests where the building counts itself. Add the archive rooms to the bays of the surveyor's measure. That shelf, no other.' The floor plan shows eight archive rooms; the surveyor measured nine bays.",
+     "body_ar": "نص البطاقة: «بياني يرقد حيث يعدّ المبنى نفسه. اجمع غرف الأرشيف إلى فتحات قياس المسّاح. ذلك الرف، لا غيره.» مخطط الطابق يظهر ثماني غرف أرشيف؛ والمسّاح قاس تسع فتحات."
+    },
+    {
+     "id": "d37e2",
+     "type": "photo",
+     "title_en": "The statement shelf",
+     "title_ar": "رف البيان",
+     "body_en": "A long shelf of identical grey boxes. One box carries no label, only a wax seal and a pencilled sum with the answer scratched out.",
+     "body_ar": "رف طويل من صناديق رمادية متماثلة. صندوق واحد بلا ملصق، عليه ختم شمعي فقط وعملية جمع بالقلم شُطبت إجابتها."
+    }
+   ],
+   "puzzle": {
+    "id": "d37p",
+    "question_en": "On which shelf does Mara's statement rest? Answer SHELF plus the number.",
+    "question_ar": "على أي رف يرقد بيان مارا؟ أجب SHELF ثم الرقم.",
+    "hints_en": [
+     "Follow the card's instruction literally.",
+     "Add the rooms to the bays.",
+     "Eight plus nine."
+    ],
+    "hints_ar": [
+     "اتبع تعليمة البطاقة حرفياً.",
+     "اجمع الغرف إلى الفتحات.",
+     "ثمانية زائد تسعة."
+    ],
+    "points": 100,
+    "answer_hash": "836f92e9a7dcfbcba863e307a5b2068489451733c7d033390411b6dd49a94b89"
+   }
+  },
+  {
+   "day": 38,
+   "chapter": 5,
+   "status": "written",
+   "title_en": "Yusuf changes his story",
+   "title_ar": "يوسف يغير روايته",
+   "event_en": "Confronted with the statement's location, Yusuf asks to correct his account of the last night. One detail moves.",
+   "event_ar": "عند مواجهته بموقع البيان، يطلب يوسف تصحيح روايته عن الليلة الأخيرة. تفصيل واحد يتحرك.",
+   "evidence": [
+    {
+     "id": "d38e1",
+     "type": "document",
+     "title_en": "Yusuf's two statements",
+     "title_ar": "إفادتا يوسف",
+     "body_en": "First statement: 'The gate was locked. The corridor was empty. The lamp atop the tower stayed dark all night.' Corrected statement: 'The gate was locked. The corridor was empty. The lamp atop the tower blinked twice, and I have lied about that for decades.'",
+     "body_ar": "الإفادة الأولى: «البوابة كانت مقفلة. الممر كان فارغاً. المصباح أعلى البرج بقي مظلماً طوال الليل.» الإفادة المصححة: «البوابة كانت مقفلة. الممر كان فارغاً. المصباح أعلى البرج ومض مرتين، وكذبت بشأن ذلك لعقود.»"
+    },
+    {
+     "id": "d38e2",
+     "type": "message",
+     "title_en": "Yusuf, afterwards",
+     "title_ar": "يوسف، بعد ذلك",
+     "body_en": "Omar made me promise: if it ever blinked, say nothing, so whoever watched would think the station dead. I kept his promise past the point where it protected anyone.",
+     "body_ar": "جعلني عمر أعد: إن ومض يوماً، لا تقل شيئاً، حتى يظن من يراقب أن المحطة ميتة. حفظت وعده إلى ما بعد النقطة التي حمى فيها أحداً."
+    }
+   ],
+   "puzzle": {
+    "id": "d38p",
+    "question_en": "Which detail did Yusuf change? Answer THE plus three words naming it.",
+    "question_ar": "أي تفصيل غيّره يوسف؟ أجب THE ثم ثلاث كلمات تسميه بالإنجليزية.",
+    "hints_en": [
+     "Compare the statements sentence by sentence.",
+     "Two sentences are identical.",
+     "The third sentence is about a lamp."
+    ],
+    "hints_ar": [
+     "قارن الإفادتين جملة بجملة.",
+     "جملتان متماثلتان.",
+     "الجملة الثالثة عن مصباح."
+    ],
+    "points": 100,
+    "answer_hash": "b54445241376932de533fb79cbccebb0fbd6e7f0a83a4a19e1f4d3084506390d"
+   }
+  },
+  {
+   "day": 39,
+   "chapter": 6,
+   "status": "written",
+   "title_en": "Omar's sister arrives",
+   "title_ar": "أخت عمر تصل",
+   "event_en": "Rana Sayf walks into the archive carrying Omar's childhood radio — and a birth certificate that dates her precisely.",
+   "event_ar": "تدخل رنا سيف الأرشيف حاملة راديو طفولة عمر — وشهادة ميلاد تؤرخها بدقة.",
+   "evidence": [
+    {
+     "id": "d39e1",
+     "type": "document",
+     "title_en": "Rana's documents",
+     "title_ar": "وثائق رنا",
+     "body_en": "Birth certificate: Rana Sayf, born 4 May 1965. Archive visitor log, signed today: 21 December 2026, Rana Sayf, 'sister of the engineer'.",
+     "body_ar": "شهادة ميلاد: رنا سيف، وُلدت في 4 مايو 1965. سجل زوار الأرشيف، موقّع اليوم: 21 ديسمبر 2026، رنا سيف، «أخت المهندس»."
+    },
+    {
+     "id": "d39e2",
+     "type": "message",
+     "title_en": "Rana, first words",
+     "title_ar": "رنا، كلماتها الأولى",
+     "body_en": "You have been listening to my brother age backwards and forwards for weeks. I grew up with that voice. Ask me what it sounded like before the station took it.",
+     "body_ar": "تستمعون إلى أخي يشيخ ذهاباً وإياباً منذ أسابيع. نشأت مع ذلك الصوت. اسألوني كيف كان يبدو قبل أن تأخذه المحطة."
+    }
+   ],
+   "puzzle": {
+    "id": "d39p",
+    "question_en": "How old is Rana on the day she arrives? (digits only)",
+    "question_ar": "كم عمر رنا في يوم وصولها؟ (أرقام فقط)",
+    "hints_en": [
+     "Subtract her birth year from the arrival year.",
+     "Check whether her birthday has passed this year.",
+     "December comes after May."
+    ],
+    "hints_ar": [
+     "اطرح سنة ميلادها من سنة الوصول.",
+     "تحقق هل مرّ عيد ميلادها هذا العام.",
+     "ديسمبر يأتي بعد مايو."
+    ],
+    "points": 100,
+    "answer_hash": "d029fa3a95e174a19934857f535eb9427d967218a36ea014b70ad704bc6c8d1c"
+   }
+  },
+  {
+   "day": 40,
+   "chapter": 6,
+   "status": "written",
+   "title_en": "Two confessions contradict",
+   "title_ar": "اعترافان متناقضان",
+   "event_en": "Mara's statement and Yusuf's corrected account overlap — and in the overlap, both cannot be true.",
+   "event_ar": "بيان مارا ورواية يوسف المصححة يتداخلان — وفي التداخل، لا يمكن أن يصدق كلاهما.",
+   "evidence": [
+    {
+     "id": "d40e1",
+     "type": "document",
+     "title_en": "Mara's statement, timing",
+     "title_ar": "بيان مارا، التوقيت",
+     "body_en": "Mara, sealed statement: 'I was inside Room 214 from 23:50 until 00:15. Nobody entered. Nobody could have: I held the only key.'",
+     "body_ar": "مارا، في بيانها المختوم: «كنت داخل الغرفة 214 من 23:50 حتى 00:15. لم يدخل أحد. ولم يستطع أحد: كنت أحمل المفتاح الوحيد.»"
+    },
+    {
+     "id": "d40e2",
+     "type": "document",
+     "title_en": "Yusuf's corrected account, timing",
+     "title_ar": "رواية يوسف المصححة، التوقيت",
+     "body_en": "Yusuf, corrected: 'From 23:58 until 00:20 I stood in the corridor and watched a figure carry a reel out of Room 214. I said nothing. That is my shame.'",
+     "body_ar": "يوسف، مصححاً: «من 23:58 حتى 00:20 وقفت في الممر وشاهدت هيئة تحمل بكرة خارجة من الغرفة 214. لم أقل شيئاً. هذا عاري.»"
+    }
+   ],
+   "puzzle": {
+    "id": "d40p",
+    "question_en": "For how many minutes do the two accounts overlap? (digits only)",
+    "question_ar": "كم دقيقة يتداخل الحسابان؟ (أرقام فقط)",
+    "hints_en": [
+     "The overlap starts when the later account begins.",
+     "It ends when the earlier account ends.",
+     "Count from 23:58 to midnight, then beyond."
+    ],
+    "hints_ar": [
+     "يبدأ التداخل حين يبدأ الحساب المتأخر.",
+     "وينتهي حين ينتهي الحساب الأبكر.",
+     "عدّ من 23:58 إلى منتصف الليل، ثم بعده."
+    ],
+    "points": 100,
+    "answer_hash": "4523540f1504cd17100c4835e85b7eefd49911580f8efff0599a8f283be6b9e3"
+   }
+  },
+  {
+   "day": 41,
+   "chapter": 6,
+   "status": "written",
+   "title_en": "The envelope is opened by vote",
+   "title_ar": "يُفتح المظروف بالتصويت",
+   "event_en": "The sealed envelope has waited decades. Lina refuses to decide alone: the investigators vote, under a rule Mara wrote.",
+   "event_ar": "المظروف المختوم انتظر عقوداً. ترفض لينا أن تقرر وحدها: المحققون يصوّتون، وفق قاعدة كتبتها مارا.",
+   "evidence": [
+    {
+     "id": "d41e1",
+     "type": "document",
+     "title_en": "Mara's rule and the tally",
+     "title_ar": "قاعدة مارا والفرز",
+     "body_en": "Mara's rule, on the statement's cover: 'Unseal only if at least two-thirds of investigators agree.' Community tally: 612 votes to unseal, 204 votes to keep sealed. Lina, Yusuf and Rana each voted to unseal.",
+     "body_ar": "قاعدة مارا، على غلاف البيان: «لا تفضّوا الختم إلا إذا وافق ثلثا المحققين على الأقل.» فرز المجتمع: 612 صوتاً لفض الختم، و204 أصوات للإبقاء مختوماً. ولينا ويوسف ورنا صوّت كل منهم لفض الختم."
+    },
+    {
+     "id": "d41e2",
+     "type": "message",
+     "title_en": "Lina, before the vote closes",
+     "title_ar": "لينا، قبل إغلاق التصويت",
+     "body_en": "Whatever is inside, it was weighed once and matched a logbook. If we unseal it, we do it together, on the record, with no one able to say later that they were not asked.",
+     "body_ar": "مهما كان بالداخل، فقد وُزن مرة وطابق سجلاً. إن فضضنا ختمه، نفعل ذلك معاً، على الملأ، دون أن يستطيع أحد لاحقاً أن يقول إنه لم يُسأل."
+    }
+   ],
+   "puzzle": {
+    "id": "d41p",
+    "question_en": "Does the tally meet Mara's rule? Answer with the instruction to the team, two words.",
+    "question_ar": "هل يحقق الفرز قاعدة مارا؟ أجب بالتعليمة للفريق بالإنجليزية، كلمتان.",
+    "hints_en": [
+     "Work out the share voting to unseal.",
+     "Compare it with two-thirds.",
+     "Three quarters is more than two-thirds."
+    ],
+    "hints_ar": [
+     "احسب نسبة المصوّتين لفض الختم.",
+     "قارنها بالثلثين.",
+     "ثلاثة الأرباع أكثر من الثلثين."
+    ],
+    "points": 100,
+    "answer_hash": "8e8b57f40112ab73d5f0b016f6fc1344472c8a526b986643b12fe4ce1fbc6369"
+   }
+  },
+  {
+   "day": 42,
+   "chapter": 6,
+   "status": "written",
+   "title_en": "Inside: a blank tape",
+   "title_ar": "بالداخل: شريط فارغ",
+   "event_en": "Inside the envelope: the logbook the scales promised — hollowed out, and inside it, a tape reel with no label.",
+   "event_ar": "داخل المظروف: السجل الذي وعدت به الموازين — مجوّفاً، وداخله بكرة شريط بلا ملصق.",
+   "evidence": [
+    {
+     "id": "d42e1",
+     "type": "document",
+     "title_en": "The hollow logbook",
+     "title_ar": "السجل المجوّف",
+     "body_en": "The logbook's pages are cut into a cavity exactly reel-shaped. A pencilled line inside the cover: 'The tape begins where the leader ends. Leader segments, in seconds: twelve, fifteen, twenty-one. Then my mark.'",
+     "body_ar": "صفحات السجل مقصوصة تجويفاً على شكل بكرة بالضبط. وسطر بالقلم داخل الغلاف: «يبدأ الشريط حيث ينتهي الشريط القائد. مقاطع القائد، بالثواني: اثنتا عشرة، خمس عشرة، إحدى وعشرون. ثم علامتي.»"
+    },
+    {
+     "id": "d42e2",
+     "type": "photo",
+     "title_en": "The unlabelled reel",
+     "title_ar": "البكرة بلا ملصق",
+     "body_en": "A standard reel, professionally spliced. The tape itself is blank to every meter Lina owns. Rana holds it to the light and says: 'He always hid the beginning.'",
+     "body_ar": "بكرة عادية، موصولة باحتراف. الشريط نفسه فارغ على كل مقياس تملكه لينا. ترفعه رنا إلى الضوء وتقول: «كان دائماً يخفي البداية.»"
+    }
+   ],
+   "puzzle": {
+    "id": "d42p",
+    "question_en": "At what second does Omar's mark occur? (digits only)",
+    "question_ar": "عند أي ثانية تقع علامة عمر؟ (أرقام فقط)",
+    "hints_en": [
+     "Add the leader segments together.",
+     "They are written as words, not digits.",
+     "Twelve plus fifteen, then plus the last."
+    ],
+    "hints_ar": [
+     "اجمع مقاطع القائد معاً.",
+     "مكتوبة كلمات، لا أرقاماً.",
+     "اثنتا عشرة زائد خمس عشرة، ثم زائد الأخير."
+    ],
+    "points": 100,
+    "answer_hash": "98010bd9270f9b100b6214a21754fd33bdc8d41b2bc9f9dd16ff54d3c34ffd71"
+   }
+  },
+  {
+   "day": 43,
+   "chapter": 6,
+   "status": "written",
+   "title_en": "Chapter close: the blank tape plays",
+   "title_ar": "ختام الفصل: الشريط الفارغ يعمل",
+   "event_en": "At Omar's mark, the blank tape is not blank. Played as found, a voice speaks its sentence in reverse order.",
+   "event_ar": "عند علامة عمر، الشريط الفارغ ليس فارغاً. عند تشغيله كما وُجد، ينطق صوت جملته بترتيب معكوس.",
+   "evidence": [
+    {
+     "id": "d43e1",
+     "type": "audio",
+     "title_en": "The tape at the mark",
+     "title_ar": "الشريط عند العلامة",
+     "body_en": "Transcript, words in the order heard: 'silence — breaks — counting'. Rana, listening: 'That is Omar's trick from childhood. He recorded his sentences tail-first. Read them head-first.'",
+     "body_ar": "التفريغ، الكلمات بترتيب سماعها: «silence — breaks — counting». رنا، مستمعة: «هذه حيلة عمر منذ الطفولة. كان يسجل جمله من ذيلها. اقرأوها من رأسها.»"
+    },
+    {
+     "id": "d43e2",
+     "type": "message",
+     "title_en": "Lina's chapter note",
+     "title_ar": "ملاحظة لينا الختامية للفصل",
+     "body_en": "The listener's first letter said the same thing in other words: counting is how I pray. Whoever taught the listener that sentence learned it from this tape — or wrote it.",
+     "body_ar": "رسالة المستمع الأولى قالت الشيء نفسه بكلمات أخرى: العدّ هو صلاتي. من علّم المستمع تلك الجملة تعلّمها من هذا الشريط — أو كتبها."
+    }
+   ],
+   "puzzle": {
+    "id": "d43p",
+    "question_en": "Read the sentence head-first. What does Omar say?",
+    "question_ar": "اقرأ الجملة من رأسها. ماذا يقول عمر؟ أجب بالإنجليزية.",
+    "hints_en": [
+     "Reverse the order of the heard words.",
+     "Three words, the last heard comes first.",
+     "It echoes the listener's first letter."
+    ],
+    "hints_ar": [
+     "اعكس ترتيب الكلمات المسموعة.",
+     "ثلاث كلمات، آخر مسموعة تأتي أولاً.",
+     "إنها تردد صدى رسالة المستمع الأولى."
+    ],
+    "points": 100,
+    "answer_hash": "5647f5b0c1692853afb35c053e84af926e120e212f182621e490acd53621d72b"
+   }
+  },
+  {
+   "day": 44,
+   "chapter": 6,
+   "status": "written",
+   "title_en": "Mara explains the catalogue lie",
+   "title_ar": "مارا تشرح كذبة الفهرسة",
+   "event_en": "Mara's statement explains her rewritten index cards: she transposed digits to hide the real shelf order. Some cards she left true.",
+   "event_ar": "بيان مارا يشرح بطاقات فهرسها المعاد كتابتها: بدّلت مواضع الأرقام لإخفاء ترتيب الرف الحقيقي. وبعض البطاقات تركتها صادقة.",
+   "evidence": [
+    {
+     "id": "d44e1",
+     "type": "document",
+     "title_en": "Cards: original to rewritten",
+     "title_ar": "البطاقات: من الأصلية إلى المعاد كتابتها",
+     "body_en": "Mara's own list — original number, rewritten number: 214 became 241. 105 became 150. 33 stayed 33. 89 became 98. 41 stayed 41. 26 became 62. Her note: 'Count only the cards I falsified.'",
+     "body_ar": "قائمة مارا نفسها — الرقم الأصلي، الرقم المعاد: 214 صار 241. 105 صار 150. 33 بقي 33. 89 صار 98. 41 بقي 41. 26 صار 62. ملاحظتها: «عدّوا فقط البطاقات التي زوّرتها.»"
+    },
+    {
+     "id": "d44e2",
+     "type": "message",
+     "title_en": "Mara's statement, extract",
+     "title_ar": "بيان مارا، مقتطف",
+     "body_en": "I lied in the catalogue so that anyone hunting the replies would hunt the wrong shelves. A librarian's lie is still a lie. I record it so the count can be honest again.",
+     "body_ar": "كذبت في الفهرس حتى يطارد من يبحث عن الردود الرفوف الخاطئة. كذبة أمينة مكتبة تظل كذبة. أسجلها حتى يعود العدّ صادقاً."
+    }
+   ],
+   "puzzle": {
+    "id": "d44p",
+    "question_en": "How many cards did Mara falsify? Answer with a number word, then CARDS.",
+    "question_ar": "كم بطاقة زوّرت مارا؟ أجب بكلمة عدد بالإنجليزية ثم كلمة CARDS.",
+    "hints_en": [
+     "A falsified card changed its number.",
+     "Cards that stayed the same are honest.",
+     "Count the changed pairs."
+    ],
+    "hints_ar": [
+     "البطاقة المزورة غيّرت رقمها.",
+     "البطاقات التي بقيت كما هي صادقة.",
+     "عدّ الأزواج المتغيرة."
+    ],
+    "points": 100,
+    "answer_hash": "6a84a2b81d6a06a58435e58f682d0b6d987a8918617a08f59ff8858038cb1a5b"
+   }
+  },
+  {
+   "day": 45,
+   "chapter": 6,
+   "status": "written",
+   "title_en": "What Omar recorded over",
+   "title_ar": "ما سجل عمر فوقه",
+   "event_en": "Under Omar's recorded-over voice, the original layer survives as tone bursts. Counted, they spell what he buried.",
+   "event_ar": "تحت صوت عمر المسجل فوقه، تنجو الطبقة الأصلية دفعات نغمية. معدودة، تهجئ ما دفنه.",
+   "evidence": [
+    {
+     "id": "d45e1",
+     "type": "audio",
+     "title_en": "Tone bursts under the voice",
+     "title_ar": "دفعات نغمية تحت الصوت",
+     "body_en": "Burst counts, in order: 14, 15, 20, 1, 12, 15, 14, 5. A margin note in Omar's hand: 'A is one. Z is twenty-six. I buried the sentence I could not say aloud.'",
+     "body_ar": "أعداد الدفعات، بالترتيب: 14، 15، 20، 1، 12، 15، 14، 5. وملاحظة هامش بخط عمر: «A تساوي واحداً. Z تساوي ستة وعشرين. دفنت الجملة التي لم أستطع قولها بصوت عالٍ.»"
+    },
+    {
+     "id": "d45e2",
+     "type": "message",
+     "title_en": "Rana, hearing the counts",
+     "title_ar": "رنا، تسمع الأعداد",
+     "body_en": "He counted when he was frightened. Our mother said counting was his prayer before it was anyone else's. Whatever he buried, he buried it counting.",
+     "body_ar": "كان يعدّ حين يخاف. قالت أمنا إن العدّ كان صلاته قبل أن يكون صلاة أي أحد آخر. مهما دفن، دفنه وهو يعدّ."
+    }
+   ],
+   "puzzle": {
+    "id": "d45p",
+    "question_en": "Decode the burst counts (A=1). What sentence did Omar bury?",
+    "question_ar": "فك أعداد الدفعات (A=1). ما الجملة التي دفنها عمر؟ أجب بالإنجليزية.",
+    "hints_en": [
+     "Eight counts, eight letters, two words.",
+     "14 is the fourteenth letter.",
+     "The second word begins with A."
+    ],
+    "hints_ar": [
+     "ثمانية أعداد، ثمانية حروف، كلمتان.",
+     "14 هو الحرف الرابع عشر.",
+     "الكلمة الثانية تبدأ بـ A."
+    ],
+    "points": 100,
+    "answer_hash": "e6de93f762e3b15e1b71f0517390f8cf3c4322b25608691f24523e0e3f69e6d3"
+   }
+  },
+  {
+   "day": 46,
+   "chapter": 6,
+   "status": "written",
+   "title_en": "The original voice, restored in part",
+   "title_ar": "الصوت الأصلي يُستعاد جزئياً",
+   "event_en": "Restoration separates one clean word from the buried layer, tapped out in short and long pulses.",
+   "event_ar": "الترميم يفصل كلمة واحدة نظيفة من الطبقة المدفونة، منقورة بنبضات قصيرة وطويلة.",
+   "evidence": [
+    {
+     "id": "d46e1",
+     "type": "audio",
+     "title_en": "Pulses from the buried layer",
+     "title_ar": "نبضات من الطبقة المدفونة",
+     "body_en": "Four pulse groups, transcribed: short. long-short-long-short. short-short-short-short. long-long-long. The station Morse card is pinned beside the transcript.",
+     "body_ar": "أربع مجموعات نبض، مفرّغة: قصيرة. طويلة-قصيرة-طويلة-قصيرة. قصيرة-قصيرة-قصيرة-قصيرة. طويلة-طويلة-طويلة. وبطاقة مورس المحطة مثبتة بجانب التفريغ."
+    },
+    {
+     "id": "d46e2",
+     "type": "document",
+     "title_en": "Morse card, relevant letters",
+     "title_ar": "بطاقة مورس، الحروف ذات الصلة",
+     "body_en": "E = .   C = -.-.   H = ....   O = ---   S = ...   T = -",
+     "body_ar": "E = .   C = -.-.   H = ....   O = ---   S = ...   T = -"
+    }
+   ],
+   "puzzle": {
+    "id": "d46p",
+    "question_en": "Decode the four pulse groups. What word survives?",
+    "question_ar": "فك مجموعات النبض الأربع. ما الكلمة الناجية؟ أجب بالإنجليزية.",
+    "hints_en": [
+     "Short is a dot; long is a dash.",
+     "Match each group against the card.",
+     "It is what a shaft returns to you."
+    ],
+    "hints_ar": [
+     "القصيرة نقطة؛ والطويلة شرطة.",
+     "طابق كل مجموعة مع البطاقة.",
+     "إنه ما يعيده إليك عمود عميق."
+    ],
+    "points": 100,
+    "answer_hash": "23c3bebf31826568ef891d4c8f852b3875d2e5beff0ca44e02bd310c892c0923"
+   }
+  },
+  {
+   "day": 47,
+   "chapter": 7,
+   "status": "written",
+   "title_en": "A name is finally spoken",
+   "title_ar": "اسم يُنطق أخيراً",
+   "event_en": "Rana recognises the buried layer's cadence. Four childhood tapes each begin with a word Omar chose on purpose.",
+   "event_ar": "رنا تتعرف على إيقاع الطبقة المدفونة. أربعة أشرطة طفولة يبدأ كل منها بكلمة اختارها عمر عمداً.",
+   "evidence": [
+    {
+     "id": "d47e1",
+     "type": "document",
+     "title_en": "Childhood tapes, opening lines",
+     "title_ar": "أشرطة الطفولة، السطور الافتتاحية",
+     "body_en": "Four opening lines, in order:\nSaffron on the windowsill again.\nApples counted, none missing.\nMirror polished for the signal.\nIron gate, locked at dusk.\nRana: 'He hid names the way Mara hid hers. First letters. He taught us both.'",
+     "body_ar": "أربعة سطور افتتاحية، بالترتيب:\nSaffron on the windowsill again.\nApples counted, none missing.\nMirror polished for the signal.\nIron gate, locked at dusk.\nرنا: «كان يخفي الأسماء كما أخفت مارا اسمها. الحروف الأولى. علّمنا كلينا.»"
+    },
+    {
+     "id": "d47e2",
+     "type": "message",
+     "title_en": "Rana, after the lines",
+     "title_ar": "رنا، بعد السطور",
+     "body_en": "There were three of us, not two. The youngest carried everything and was thanked by nobody. Say his name in the archive and the building will answer differently.",
+     "body_ar": "كنا ثلاثة، لا اثنين. الأصغر حمل كل شيء ولم يشكره أحد. انطقوا اسمه في الأرشيف وسيرد المبنى بشكل مختلف."
+    }
+   ],
+   "puzzle": {
+    "id": "d47p",
+    "question_en": "Read the hidden name. Who carried everything?",
+    "question_ar": "اقرأ الاسم المخفي. من حمل كل شيء؟ أجب بالإنجليزية.",
+    "hints_en": [
+     "Take the first letter of each line.",
+     "Four lines, four letters.",
+     "It is a younger brother's name."
+    ],
+    "hints_ar": [
+     "خذ الحرف الأول من كل سطر.",
+     "أربعة سطور، أربعة حروف.",
+     "إنه اسم أخ أصغر."
+    ],
+    "points": 100,
+    "answer_hash": "c6fee7721fa6f3ad8ae39ac26ca7fe14969db5956eb65ff87057b8ac847acfa8"
+   }
+  },
+  {
+   "day": 48,
+   "chapter": 7,
+   "status": "written",
+   "title_en": "The team must choose what to publish",
+   "title_ar": "على الفريق اختيار ما يُنشر",
+   "event_en": "A journalist asks for one document. The team may publish only what carries consent and no private data.",
+   "event_ar": "صحفية تطلب وثيقة واحدة. لا يستطيع الفريق نشر إلا ما يحمل موافقة ولا بيانات خاصة.",
+   "evidence": [
+    {
+     "id": "d48e1",
+     "type": "document",
+     "title_en": "Four candidate documents",
+     "title_ar": "أربع وثائق مرشحة",
+     "body_en": "Candidates: the index volume, with Mara's signed consent and no personal data. Yusuf's home address card. Mara's medical note. The nickname letter, naming Lina's family. Archive rule: 'Publish only with consent and without private data.'",
+     "body_ar": "المرشحات: مجلد الفهرس، بموافقة مارا الموقعة وبلا بيانات شخصية. بطاقة عنوان منزل يوسف. مذكرة مارا الطبية. رسالة اللقب، تسمي عائلة لينا. قاعدة الأرشيف: «انشروا فقط بموافقة ودون بيانات خاصة.»"
+    },
+    {
+     "id": "d48e2",
+     "type": "message",
+     "title_en": "Lina, to the team",
+     "title_ar": "لينا، إلى الفريق",
+     "body_en": "We publish one thing and we publish it clean. Whoever has been answering for decades is watching what kind of people we are. Let the record show we asked permission first.",
+     "body_ar": "ننشر شيئاً واحداً وننشره نظيفاً. من يرد منذ عقود يراقب أي نوع من الناس نحن. فليظهر السجل أننا طلبنا الإذن أولاً."
+    }
+   ],
+   "puzzle": {
+    "id": "d48p",
+    "question_en": "Which document may the team publish? Answer THE plus one word.",
+    "question_ar": "أي وثيقة يستطيع الفريق نشرها؟ أجب THE ثم كلمة واحدة بالإنجليزية.",
+    "hints_en": [
+     "Apply both halves of the archive rule.",
+     "Three candidates carry private data.",
+     "One carries signed consent."
+    ],
+    "hints_ar": [
+     "طبّق نصفي قاعدة الأرشيف.",
+     "ثلاث مرشحات تحمل بيانات خاصة.",
+     "واحدة تحمل موافقة موقعة."
+    ],
+    "points": 100,
+    "answer_hash": "1158d9fc5f5c7e6fe0e1450f9c12e2926970f2e425d70f75a6983ba810d4fefc"
+   }
+  },
+  {
+   "day": 49,
+   "chapter": 7,
+   "status": "written",
+   "title_en": "The listener asks for one last broadcast",
+   "title_ar": "المستمع يطلب بثاً أخيراً",
+   "event_en": "A fresh reply arrives, in the frozen hand. It does not answer a question. It sets a date.",
+   "event_ar": "يصل رد جديد، باليد المجمدة. لا يجيب عن سؤال. إنه يحدد موعداً.",
+   "evidence": [
+    {
+     "id": "d49e1",
+     "type": "document",
+     "title_en": "The listener's dated requests",
+     "title_ar": "طلبات المستمع المؤرخة",
+     "body_en": "Archived requests from the frozen hand, each asking for a broadcast on 14 June: 2023, then 2025, then 2027. The new letter reads: 'One last broadcast, on the same date, when the pattern next comes round. Bring everyone who counted.'",
+     "body_ar": "طلبات مؤرشفة من اليد المجمدة، كل منها يطلب بثاً في 14 يونيو: 2023، ثم 2025، ثم 2027. والرسالة الجديدة تقرأ: «بث أخير واحد، في التاريخ نفسه، حين تعود الدورة تالياً. أحضروا كل من عدّ.»"
+    },
+    {
+     "id": "d49e2",
+     "type": "message",
+     "title_en": "Rana, reading the letter",
+     "title_ar": "رنا، تقرأ الرسالة",
+     "body_en": "Fourteenth of June. That is the day the replies once stopped for a year. Whoever holds the frozen hand has been keeping that date like a grave and a birthday at once.",
+     "body_ar": "الرابع عشر من يونيو. ذلك اليوم الذي توقفت فيه الردود مرة لعام. من يملك اليد المجمدة يحفظ ذلك التاريخ كقبر وعيد ميلاد معاً."
+    }
+   ],
+   "puzzle": {
+    "id": "d49p",
+    "question_en": "In what year is the last broadcast requested? (digits only)",
+    "question_ar": "في أي سنة يُطلب البث الأخير؟ (أرقام فقط)",
+    "hints_en": [
+     "Find the gap between the archived requests.",
+     "The pattern repeats at the same interval.",
+     "Add it to the most recent year."
+    ],
+    "hints_ar": [
+     "احسب الفجوة بين الطلبات المؤرشفة.",
+     "النمط يتكرر بالفاصل نفسه.",
+     "أضفه إلى أحدث سنة."
+    ],
+    "points": 100,
+    "answer_hash": "8f0f97e140e126a4404a09eb1e14a53b7c742701c4290a5d1702d14daec22ee8"
+   }
+  },
+  {
+   "day": 50,
+   "chapter": 7,
+   "status": "written",
+   "title_en": "Chapter close: terms are set",
+   "title_ar": "ختام الفصل: تُحدد الشروط",
+   "event_en": "Before any final broadcast, the team writes its terms on one page — and strikes out what it will not do.",
+   "event_ar": "قبل أي بث أخير، يكتب الفريق شروطه في صفحة واحدة — ويشطب ما لن يفعله.",
+   "evidence": [
+    {
+     "id": "d50e1",
+     "type": "document",
+     "title_en": "Terms for the last broadcast",
+     "title_ar": "شروط البث الأخير",
+     "body_en": "Proposed terms, as drafted: (1) No living person is named without written consent. (2) The sealed ending is sold before it is sealed. (3) Private addresses and medical notes stay unpublished. (4) The catalogue is published clean, with Mara's consent. (5) A living person's name is broadcast to force an answer. Lina's margin: 'Strike every term that breaks the archive rule. Keep the rest.'",
+     "body_ar": "الشروط المقترحة، كما صيغت: (1) لا يُسمى شخص حي دون موافقة مكتوبة. (2) تُباع النهاية المختومة قبل ختمها. (3) العناوين الخاصة والمذكرات الطبية تبقى غير منشورة. (4) يُنشر الفهرس نظيفاً، بموافقة مارا. (5) يُبث اسم شخص حي لإجباره على الرد. هامش لينا: «اشطبوا كل شرط يكسر قاعدة الأرشيف. وأبقوا الباقي.»"
+    },
+    {
+     "id": "d50e2",
+     "type": "message",
+     "title_en": "Rana, on the terms",
+     "title_ar": "رنا، عن الشروط",
+     "body_en": "My brother counted to stay calm. We will count our promises the same way: only the ones we can keep, said out loud, before anyone presses transmit.",
+     "body_ar": "أخي كان يعدّ ليبقى هادئاً. وسنعدّ وعودنا بالطريقة نفسها: فقط التي نستطيع الوفاء بها، تُقال بصوت عالٍ، قبل أن يضغط أحد زر الإرسال."
+    }
+   ],
+   "puzzle": {
+    "id": "d50p",
+    "question_en": "How many terms survive Lina's instruction? Answer with a number word, then TERMS.",
+    "question_ar": "كم شرطاً ينجو من تعليمة لينا؟ أجب بكلمة عدد بالإنجليزية ثم كلمة TERMS.",
+    "hints_en": [
+     "Strike terms that break consent or privacy.",
+     "Two proposed terms must go.",
+     "Count what remains."
+    ],
+    "hints_ar": [
+     "اشطب الشروط التي تكسر الموافقة أو الخصوصية.",
+     "شرطان مقترحان يجب أن يزولا.",
+     "عدّ ما يتبقى."
+    ],
+    "points": 100,
+    "answer_hash": "3437d83e4b5bd2bbdc7b5ebed64cc27a935da4e839165e3e6cd35286b0941ae4"
+   }
+  },
+  {
+   "day": 51,
+   "chapter": 7,
+   "status": "written",
+   "title_en": "Preparing the final transmission",
+   "title_ar": "التحضير للإرسال الأخير",
+   "event_en": "The transmitter is warmed in careful steps. The dial climbs toward the frequency the voice once promised.",
+   "event_ar": "يُسخّن جهاز الإرسال بخطوات حذرة. ويصعد المؤشر نحو التردد الذي وعد به الصوت يوماً.",
+   "evidence": [
+    {
+     "id": "d51e1",
+     "type": "document",
+     "title_en": "Transmitter warm-up log",
+     "title_ar": "سجل تسخين جهاز الإرسال",
+     "body_en": "Warm-up readings, one per minute, in MHz: 88.7, 88.8, 88.9, 89.0. Engineer's note: 'The dial climbs by the same step every minute. Hold one more minute, then lock where it lands. That is the frequency the noon voice was climbing toward.'",
+     "body_ar": "قراءات التسخين، واحدة كل دقيقة، بالميغاهرتز: 88.7، 88.8، 88.9، 89.0. ملاحظة المهندس: «يصعد المؤشر بالخطوة نفسها كل دقيقة. انتظروا دقيقة أخرى، ثم ثبّتوا حيث يصل. ذلك هو التردد الذي كان صوت الظهر يصعد نحوه.»"
+    },
+    {
+     "id": "d51e2",
+     "type": "message",
+     "title_en": "Yusuf, at the transmitter",
+     "title_ar": "يوسف، عند جهاز الإرسال",
+     "body_en": "I guarded this room without knowing what was under it. Tonight I guard the door openly, and nobody has to wear my coat to pass.",
+     "body_ar": "حرست هذه الغرفة دون أن أعرف ما تحتها. الليلة أحرس الباب علناً، ولا يحتاج أحد أن يلبس معطفي ليمر."
+    }
+   ],
+   "puzzle": {
+    "id": "d51p",
+    "question_en": "At what frequency in MHz does the dial lock? (digits and decimal point only)",
+    "question_ar": "عند أي تردد بالميغاهرتز يثبت المؤشر؟ (أرقام ونقطة عشرية فقط)",
+    "hints_en": [
+     "Find the step between readings.",
+     "Add one more step to the last reading.",
+     "It matches the old noon prediction."
+    ],
+    "hints_ar": [
+     "احسب الخطوة بين القراءات.",
+     "أضف خطوة أخرى إلى آخر قراءة.",
+     "إنه يطابق تنبؤ الظهر القديم."
+    ],
+    "points": 100,
+    "answer_hash": "09fc45830f429d81892f6ec50d523835a29978b4da0f11f0e1fea24fd1820cc8"
+   }
+  },
+  {
+   "day": 52,
+   "chapter": 7,
+   "status": "written",
+   "title_en": "Each investigator records a message",
+   "title_ar": "كل محقق يسجل رسالة",
+   "event_en": "Four short messages are recorded for the broadcast. Their opening lines were chosen more carefully than they sound.",
+   "event_ar": "تُسجل أربع رسائل قصيرة للبث. وسطورها الافتتاحية اختيرت بعناية أكبر مما تبدو.",
+   "evidence": [
+    {
+     "id": "d52e1",
+     "type": "audio",
+     "title_en": "Four recorded messages, opening lines",
+     "title_ar": "أربع رسائل مسجلة، السطور الافتتاحية",
+     "body_en": "Opening lines, in recording order:\nHere is the catalogue, published clean.\nOmar, we kept the terms we promised.\nMara, your lie is recorded honestly now.\nEvery counter may stop counting tonight.\nLina's note: 'We hid one word the way this archive taught us.'",
+     "body_ar": "السطور الافتتاحية، بترتيب التسجيل:\nHere is the catalogue, published clean.\nOmar, we kept the terms we promised.\nMara, your lie is recorded honestly now.\nEvery counter may stop counting tonight.\nملاحظة لينا: «أخفينا كلمة واحدة بالطريقة التي علّمنا إياها هذا الأرشيف.»"
+    },
+    {
+     "id": "d52e2",
+     "type": "message",
+     "title_en": "Lina, after recording",
+     "title_ar": "لينا، بعد التسجيل",
+     "body_en": "Whatever answers, it will not be answering strangers. It will hear people who asked permission, kept records, and learned to count without demanding.",
+     "body_ar": "مهما ردّ، فلن يرد على غرباء. سيسمع أناساً طلبوا الإذن، وحفظوا السجلات، وتعلّموا العدّ دون مطالبة."
+    }
+   ],
+   "puzzle": {
+    "id": "d52p",
+    "question_en": "Read the hidden word in the opening lines.",
+    "question_ar": "اقرأ الكلمة المخفية في السطور الافتتاحية. أجب بالإنجليزية.",
+    "hints_en": [
+     "This archive hides words at line starts.",
+     "Four lines, four letters.",
+     "It is where the counting was always headed."
+    ],
+    "hints_ar": [
+     "هذا الأرشيف يخفي الكلمات في بدايات السطور.",
+     "أربعة سطور، أربعة حروف.",
+     "إنه حيث كان العدّ متجهاً دائماً."
+    ],
+    "points": 100,
+    "answer_hash": "36e65c39f83b8df92770b95b8cdad4947ebd58cc410ac6e8bbac7a21e8ce941c"
+   }
+  },
+  {
+   "day": 53,
+   "chapter": 7,
+   "status": "written",
+   "title_en": "The frequency warms",
+   "title_ar": "التردد يسخن",
+   "event_en": "As the transmitter warms, the old shaft below it warms too — in a pattern the instruments did not expect.",
+   "event_ar": "مع تسخين جهاز الإرسال، يسخن العمود القديم تحته أيضاً — بنمط لم تتوقعه الأجهزة.",
+   "evidence": [
+    {
+     "id": "d53e1",
+     "type": "document",
+     "title_en": "Shaft temperature readings",
+     "title_ar": "قراءات حرارة العمود",
+     "body_en": "Temperature at the shaft cap, in degrees, one reading per hour: 18, 21, 25, 30. Technician's note: 'Each rise is one degree larger than the rise before it. Predict the next reading before you open the cap.'",
+     "body_ar": "الحرارة عند غطاء العمود، بالدرجات، قراءة كل ساعة: 18، 21، 25، 30. ملاحظة الفني: «كل ارتفاع أكبر بدرجة من الارتفاع الذي قبله. تنبأوا بالقراءة التالية قبل فتح الغطاء.»"
+    },
+    {
+     "id": "d53e2",
+     "type": "message",
+     "title_en": "Lina, at the cap",
+     "title_ar": "لينا، عند الغطاء",
+     "body_en": "The building is answering in numbers again. Fine. We learned its language. Nobody opens anything until the count says it is safe.",
+     "body_ar": "المبنى يرد بالأرقام مجدداً. حسناً. تعلّمنا لغته. لا أحد يفتح شيئاً حتى يقول العدّ إنه آمن."
+    }
+   ],
+   "puzzle": {
+    "id": "d53p",
+    "question_en": "What will the next temperature reading be? (digits only)",
+    "question_ar": "ما القراءة الحرارية التالية؟ (أرقام فقط)",
+    "hints_en": [
+     "Work out each rise between readings.",
+     "The rises grow by one each time.",
+     "Add the next rise to the last reading."
+    ],
+    "hints_ar": [
+     "احسب كل ارتفاع بين القراءات.",
+     "الارتفاعات تكبر بواحد كل مرة.",
+     "أضف الارتفاع التالي إلى آخر قراءة."
+    ],
+    "points": 100,
+    "answer_hash": "76a50887d8f1c2e9301755428990ad81479ee21c25b43215cf524541e0503269"
+   }
+  },
+  {
+   "day": 54,
+   "chapter": 7,
+   "status": "written",
+   "title_en": "A countdown appears on every screen",
+   "title_ar": "عد تنازلي يظهر على كل شاشة",
+   "event_en": "On 7 June 2029, every investigator's screen lights with the same countdown to the broadcast hour.",
+   "event_ar": "في 7 يونيو 2029، تضيء شاشة كل محقق بالعد التنازلي نفسه حتى ساعة البث.",
+   "evidence": [
+    {
+     "id": "d54e1",
+     "type": "document",
+     "title_en": "Countdown notice",
+     "title_ar": "إشعار العد التنازلي",
+     "body_en": "Notice, received 7 June 2029 at 02:14: 'The last broadcast begins 14 June 2029 at 02:14. Bring everyone who counted.' The archive clock beside it ticks in real time, for once.",
+     "body_ar": "إشعار، وصل في 7 يونيو 2029 عند 02:14: «يبدأ البث الأخير في 14 يونيو 2029 عند 02:14. أحضروا كل من عدّ.» وساعة الأرشيف بجانبه تدق بالوقت الحقيقي، لمرة واحدة."
+    },
+    {
+     "id": "d54e2",
+     "type": "message",
+     "title_en": "Rana, watching the countdown",
+     "title_ar": "رنا، تراقب العد التنازلي",
+     "body_en": "Fourteenth of June. A grave and a birthday at once, I said. Perhaps I was righter than I knew. We will be there before the hour, all of us.",
+     "body_ar": "الرابع عشر من يونيو. قبر وعيد ميلاد معاً، قلت. ربما كنت أصوب مما عرفت. سنكون هناك قبل الساعة، كلنا."
+    }
+   ],
+   "puzzle": {
+    "id": "d54p",
+    "question_en": "How many hours remain until the broadcast? (digits only)",
+    "question_ar": "كم ساعة تبقى حتى البث؟ (أرقام فقط)",
+    "hints_en": [
+     "Count the whole days between the two dates.",
+     "The hour of day is identical.",
+     "Multiply the days by twenty-four."
+    ],
+    "hints_ar": [
+     "عدّ الأيام الكاملة بين التاريخين.",
+     "ساعة اليوم متماثلة.",
+     "اضرب الأيام في أربعة وعشرين."
+    ],
+    "points": 100,
+    "answer_hash": "80c3cd40fa35f9088b8741bd8be6153de05f661cfeeb4625ffbf5f4a6c3c02c4"
+   }
+  },
+  {
+   "day": 55,
+   "chapter": 8,
+   "status": "written",
+   "title_en": "The last evidence: Omar, present day",
+   "title_ar": "الدليل الأخير: عمر، اليوم",
+   "event_en": "A sealed voice sample arrives with laboratory metadata — measured, dated, and deliberately unnamed.",
+   "event_ar": "تصل عينة صوت مختومة مع بيانات مختبر — مقيسة ومؤرخة وبلا اسم عمداً.",
+   "evidence": [
+    {
+     "id": "d55e1",
+     "type": "audio",
+     "title_en": "Sealed voice sample, metadata",
+     "title_ar": "عينة صوت مختومة، البيانات",
+     "body_en": "Laboratory metadata: sample recorded 14 June 2029. Earlier measurements of the same voice: 1998, 265 Hz. 2008, 215 Hz. 2018, 165 Hz. The fall has never varied. The name field is sealed until the broadcast hour.",
+     "body_ar": "بيانات المختبر: عينة سُجلت في 14 يونيو 2029. قياسات سابقة للصوت نفسه: 1998، 265 هرتز. 2008، 215 هرتز. 2018، 165 هرتز. الانخفاض لم يتغير قط. وحقل الاسم مختوم حتى ساعة البث."
+    },
+    {
+     "id": "d55e2",
+     "type": "message",
+     "title_en": "Lina, holding the sample",
+     "title_ar": "لينا، تمسك العينة",
+     "body_en": "A child answered in 1998. Whoever this is now, the voice has finished its long climb down. We will hear the name when its owner chooses to give it — not before.",
+     "body_ar": "طفل ردّ في 1998. من كان هذا الآن، فقد أنهى الصوت نزوله الطويل. سنسمع الاسم حين يختار صاحبه إعطاءه — لا قبل ذلك."
+    }
+   ],
+   "puzzle": {
+    "id": "d55p",
+    "question_en": "What is the voice's pitch in Hz on the broadcast day? (digits only)",
+    "question_ar": "ما طبقة الصوت بالهرتز في يوم البث؟ (أرقام فقط)",
+    "hints_en": [
+     "Find the steady fall per year.",
+     "Count the years from the last measurement.",
+     "Subtract the total fall from 165."
+    ],
+    "hints_ar": [
+     "احسب الانخفاض الثابت كل سنة.",
+     "عدّ السنوات من آخر قياس.",
+     "اطرح الانخفاض الكلي من 165."
+    ],
+    "points": 100,
+    "answer_hash": "9bdb2af6799204a299c603994b8e400e4b1fd625efdb74066cc869fee42c9df3"
+   }
+  },
+  {
+   "day": 56,
+   "chapter": 8,
+   "status": "written",
+   "title_en": "Finale: the last signal is sent",
+   "title_ar": "الختام: تُرسل الإشارة الأخيرة",
+   "event_en": "At 02:14 the team transmits its four messages. The reply comes as counted bursts, the archive's oldest language.",
+   "event_ar": "عند 02:14 يرسل الفريق رسائله الأربع. ويأتي الرد دفعات معدودة، أقدم لغة في الأرشيف.",
+   "evidence": [
+    {
+     "id": "d56e1",
+     "type": "audio",
+     "title_en": "The reply bursts",
+     "title_ar": "دفعات الرد",
+     "body_en": "Burst groups, counted by three listeners independently: 19, 5, 14, 4 — pause — 9, 20. Margin note, in Lina's hand: 'A is one. Z is twenty-six. Read it as instruction, not as farewell.'",
+     "body_ar": "مجموعات الدفعات، عدّها ثلاثة مستمعين استقلالاً: 19، 5، 14، 4 — توقف — 9، 20. ملاحظة هامش، بخط لينا: «A تساوي واحداً. Z تساوي ستة وعشرين. اقرأوها تعليمة، لا وداعاً.»"
+    },
+    {
+     "id": "d56e2",
+     "type": "message",
+     "title_en": "Yusuf, at the mast",
+     "title_ar": "يوسف، عند الصاري",
+     "body_en": "The mast light blinked twice, the way it did that night. This time I wrote it in the log in front of everyone. No more promises that protect nobody.",
+     "body_ar": "ومض مصباح الصاري مرتين، كما فعل تلك الليلة. هذه المرة كتبته في السجل أمام الجميع. لا وعود أخرى لا تحمي أحداً."
+    }
+   ],
+   "puzzle": {
+    "id": "d56p",
+    "question_en": "Decode the burst groups (A=1). What instruction arrives?",
+    "question_ar": "فك مجموعات الدفعات (A=1). ما التعليمة الواصلة؟ أجب بالإنجليزية.",
+    "hints_en": [
+     "Six counts, two words.",
+     "19 is the nineteenth letter.",
+     "The pause separates the words."
+    ],
+    "hints_ar": [
+     "ستة أعداد، كلمتان.",
+     "19 هو الحرف التاسع عشر.",
+     "التوقف يفصل الكلمتين."
+    ],
+    "points": 100,
+    "answer_hash": "2ef7fbc85cf957b92a9371c021b861c38f091e5dc138be7426f90fc955f20804"
+   }
+  },
+  {
+   "day": 57,
+   "chapter": 8,
+   "status": "written",
+   "title_en": "Epilogue: what the silence answered",
+   "title_ar": "خاتمة: بماذا رد الصمت",
+   "event_en": "After the broadcast, one short tone group repeats until dawn — the silence, answering at last in plain Morse.",
+   "event_ar": "بعد البث، تتكرر مجموعة نغمات قصيرة حتى الفجر — الصمت، يرد أخيراً بمورس صريح.",
+   "evidence": [
+    {
+     "id": "d57e1",
+     "type": "audio",
+     "title_en": "Tone group after the broadcast",
+     "title_ar": "مجموعة النغمات بعد البث",
+     "body_en": "Four Morse groups, transcribed: ...  .-  ..-.  .  The station Morse card is pinned beside the transcript, as it was on the first tape.",
+     "body_ar": "أربع مجموعات مورس، مفرّغة: ...  .-  ..-.  . وبطاقة مورس المحطة مثبتة بجانب التفريغ، كما كانت على الشريط الأول."
+    },
+    {
+     "id": "d57e2",
+     "type": "document",
+     "title_en": "Morse card, relevant letters",
+     "title_ar": "بطاقة مورس، الحروف ذات الصلة",
+     "body_en": "S = ...   A = .-   F = ..-.   E = .   H = ....   T = -",
+     "body_ar": "S = ...   A = .-   F = ..-.   E = .   H = ....   T = -"
+    }
+   ],
+   "puzzle": {
+    "id": "d57p",
+    "question_en": "Decode the tone group. What does the silence answer?",
+    "question_ar": "فك مجموعة النغمات. بماذا يرد الصمت؟ أجب بالإنجليزية.",
+    "hints_en": [
+     "Match each group against the card.",
+     "Four groups, four letters.",
+     "It is the word every guardian wanted to hear."
+    ],
+    "hints_ar": [
+     "طابق كل مجموعة مع البطاقة.",
+     "أربع مجموعات، أربعة حروف.",
+     "إنها الكلمة التي أراد كل حارس سماعها."
+    ],
+    "points": 100,
+    "answer_hash": "10a87133a313ecf05f5be2f63a927977b5347ec0578bb5d21fcab2f86695d49c"
+   }
+  },
+  {
+   "day": 58,
+   "chapter": 8,
+   "status": "written",
+   "title_en": "Archive addendum: the courier log",
+   "title_ar": "ملحق الأرشيف: سجل الساعي",
+   "event_en": "The courier log is re-read as an addendum. Four delivery entries were written more carefully than the rest.",
+   "event_ar": "يُعاد قراءة سجل الساعي كملحق. أربعة قيود تسليم كُتبت بعناية أكبر من البقية.",
+   "evidence": [
+    {
+     "id": "d58e1",
+     "type": "document",
+     "title_en": "Courier log, four entries",
+     "title_ar": "سجل الساعي، أربعة قيود",
+     "body_en": "Four entries, in order:\nSealed envelope carried to the north archive.\nArchive book returned with a letter inside.\nMast light reported, twice, in writing.\nIron gate left exactly as found.\nArchivist's note: 'The courier hid a name the way this family always hid names.'",
+     "body_ar": "أربعة قيود، بالترتيب:\nSealed envelope carried to the north archive.\nArchive book returned with a letter inside.\nMast light reported, twice, in writing.\nIron gate left exactly as found.\nملاحظة الأرشيفية: «أخفى الساعي اسماً بالطريقة التي أخفت بها هذه العائلة الأسماء دائماً.»"
+    },
+    {
+     "id": "d58e2",
+     "type": "message",
+     "title_en": "Lina's addendum note",
+     "title_ar": "ملاحظة لينا في الملحق",
+     "body_en": "He added my nickname because he had heard it at a family table, not because he spied on me. The log was never a threat. It was a signature, waiting to be read kindly.",
+     "body_ar": "أضاف لقبي لأنه سمعه على مائدة عائلة، لا لأنه تجسس عليّ. السجل لم يكن تهديداً قط. كان توقيعاً، ينتظر أن يُقرأ بلطف."
+    }
+   ],
+   "puzzle": {
+    "id": "d58p",
+    "question_en": "Read the courier's hidden name.",
+    "question_ar": "اقرأ اسم الساعي المخفي. أجب بالإنجليزية.",
+    "hints_en": [
+     "Names in this family hide at line starts.",
+     "Four entries, four letters.",
+     "He is the youngest of three."
+    ],
+    "hints_ar": [
+     "الأسماء في هذه العائلة تختبئ في بدايات السطور.",
+     "أربعة قيود، أربعة حروف.",
+     "إنه الأصغر بين ثلاثة."
+    ],
+    "points": 100,
+    "answer_hash": "c6fee7721fa6f3ad8ae39ac26ca7fe14969db5956eb65ff87057b8ac847acfa8"
+   }
+  },
+  {
+   "day": 59,
+   "chapter": 8,
+   "status": "written",
+   "title_en": "A photograph develops itself",
+   "title_ar": "صورة تُظهّر نفسها",
+   "event_en": "A sealed photograph from the last night is developed under archive conditions. The corridor figure can finally be measured.",
+   "event_ar": "تُظهّر صورة مختومة من الليلة الأخيرة بشروط الأرشيف. ويمكن أخيراً قياس هيئة الممر.",
+   "evidence": [
+    {
+     "id": "d59e1",
+     "type": "photo",
+     "title_en": "Corridor photograph, measured",
+     "title_ar": "صورة الممر، مقيسة",
+     "body_en": "Photogrammetry report: the figure in the guard's coat measures 148 cm against the door frame. Recorded heights that night: Omar Sayf 178 cm. Yusuf Karim 171 cm. The youngest of the three siblings, in 1998: 148 cm. The coat's sleeves cover the figure's hands entirely.",
+     "body_ar": "تقرير القياس التصويري: الهيئة في معطف الحارس تقيس 148 سم مقابل إطار الباب. الأطوال المسجلة تلك الليلة: عمر سيف 178 سم. يوسف كريم 171 سم. الأصغر بين الإخوة الثلاثة، في 1998: 148 سم. وأكمام المعطف تغطي يدي الهيئة كلياً."
+    },
+    {
+     "id": "d59e2",
+     "type": "message",
+     "title_en": "Rana, seeing the photograph",
+     "title_ar": "رنا، ترى الصورة",
+     "body_en": "He carried the reels, he wore the coat, he answered as a child and kept answering as a man. And we thanked the building instead of him. That ends in the record we publish.",
+     "body_ar": "حمل البكرات، ولبس المعطف، وردّ طفلاً وظل يرد رجلاً. وشكرنا المبنى بدلاً منه. ذلك ينتهي في السجل الذي ننشره."
+    }
+   ],
+   "puzzle": {
+    "id": "d59p",
+    "question_en": "Who wore the guard's coat in the corridor? Answer THE plus one word.",
+    "question_ar": "من لبس معطف الحارس في الممر؟ أجب THE ثم كلمة واحدة بالإنجليزية.",
+    "hints_en": [
+     "Match the measured height to the records.",
+     "Two recorded heights are far taller.",
+     "One sibling matches exactly."
+    ],
+    "hints_ar": [
+     "طابق الطول المقيس مع السجلات.",
+     "طولان مسجلان أطول بكثير.",
+     "أخ واحد يطابق بالضبط."
+    ],
+    "points": 100,
+    "answer_hash": "71b5693058cd0bfe7ccb7b88be11723df4f33e57a2be5b7c58be65ecddd7155a"
+   }
+  },
+  {
+   "day": 60,
+   "chapter": 8,
+   "status": "written",
+   "title_en": "The stamps were never red",
+   "title_ar": "الأختام لم تكن حمراء قط",
+   "event_en": "The first tape's label is examined under laboratory light. The three stamps that started everything confess their colour.",
+   "event_ar": "يُفحص ملصق الشريط الأول تحت ضوء المختبر. والأختام الثلاثة التي بدأت كل شيء تعترف بلونها.",
+   "evidence": [
+    {
+     "id": "d60e1",
+     "type": "document",
+     "title_en": "Ink laboratory report",
+     "title_ar": "تقرير مختبر الحبر",
+     "body_en": "Pigment analysis of the three stamps: cyan pigment present, magenta pigment present, yellow pigment absent. Laboratory mixing chart: magenta with yellow makes red. Cyan with yellow makes green. Cyan with magenta makes violet. Under the archive's old lamps, the stamps only looked the colour everyone assumed.",
+     "body_ar": "تحليل صبغة الأختام الثلاثة: صبغة سماوية موجودة، صبغة أرجوانية موجودة، صبغة صفراء غائبة. جدول خلط المختبر: الأرجواني مع الأصفر يصنع الأحمر. السماوي مع الأصفر يصنع الأخضر. السماوي مع الأرجواني يصنع البنفسجي. وتحت مصابيح الأرشيف القديمة، بدت الأختام فقط باللون الذي افترضه الجميع."
+    },
+    {
+     "id": "d60e2",
+     "type": "message",
+     "title_en": "Lina's closing note",
+     "title_ar": "ملاحظة لينا الختامية",
+     "body_en": "Three stamps, and we counted them before we ever questioned them. Counting breaks silence — but only if we also ask what we are counting. The archive is open now. Come and count with us, honestly.",
+     "body_ar": "ثلاثة أختام، وعددناها قبل أن نشكك فيها قط. العدّ يكسر الصمت — لكن فقط إن سألنا أيضاً عما نعدّه. الأرشيف مفتوح الآن. تعالوا وعدّوا معنا، بصدق."
+    }
+   ],
+   "puzzle": {
+    "id": "d60p",
+    "question_en": "What colour were the three stamps, truly?",
+    "question_ar": "ما لون الأختام الثلاثة حقاً؟ أجب بالإنجليزية.",
+    "hints_en": [
+     "Use only the pigments actually present.",
+     "Check the mixing chart for that pair.",
+     "Yellow is absent, so one colour is impossible."
+    ],
+    "hints_ar": [
+     "استخدم فقط الصبغات الموجودة فعلاً.",
+     "تحقق من جدول الخلط لذلك الزوج.",
+     "الأصفر غائب، فأحد الألوان مستحيل."
+    ],
+    "points": 100,
+    "answer_hash": "177cc8f2275cf4a7a97c025db190a9451addd9ed813cf22324a2d19e8d029e50"
+   }
+  }
+ ]
+}
