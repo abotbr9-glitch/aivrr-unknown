@@ -1,0 +1,19 @@
+<!doctype html><html lang="ar" dir="rtl"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AIVRR — تعيين كلمة المرور</title>
+<body style="background:#090A0D;color:#F1F1F1;font-family:system-ui;padding:24px;max-width:480px;margin:auto">
+<h2 style="color:#C7A66A">AIVRR — THE UNKNOWN</h2>
+<p>عيّن كلمة مرور حساب المدير:</p>
+<input id="pw" type="password" placeholder="كلمة المرور الجديدة" style="width:100%;padding:14px;border-radius:10px;border:1px solid #1D222C;background:#12151B;color:#F1F1F1;box-sizing:border-box">
+<button id="go" style="width:100%;padding:14px;margin-top:12px;border:0;border-radius:10px;background:#C7A66A;color:#090A0D;font-weight:700">حفظ كلمة المرور</button>
+<p id="msg"></p>
+<script>
+const ANON="eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImJkZWJqb25yc2NlYm5ldmVqa3B0Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTc4ODAxMjcsImV4cCI6MjExMzQ1NjEyN30.syKVHk_VmhT0XtJd1LjasPIkSQY8CtghgjnK96Cgrxc", URL_="https://bdebjonrscebnevejkpt.supabase.co";
+const h=new URLSearchParams(location.hash.slice(1)), tok=h.get("access_token");
+document.getElementById("msg").textContent = tok ? "" : "الرابط ناقص أو منتهي. اطلب رابطاً جديداً.";
+document.getElementById("go").onclick=async()=>{
+  const pw=document.getElementById("pw").value;
+  if(pw.length<8){msg.textContent="كلمة المرور 8 أحرف على الأقل.";return;}
+  const r=await fetch(URL_+"/auth/v1/user",{method:"PUT",headers:{apikey:ANON,Authorization:"Bearer "+tok,"Content-Type":"application/json"},body:JSON.stringify({password:pw})});
+  msg.textContent = r.ok ? "تم تعيين كلمة المرور بنجاح. ارجع للمحادثة وقل: تم" : "فشل: "+(await r.text()).slice(0,200);
+};
+</script></body></html>
